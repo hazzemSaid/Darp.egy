@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "959617038859",
+    "project_id": "darp-6b8aa",
+    "storage_bucket": "darp-6b8aa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:959617038859:android:19e4f9ccc697f59549e50e",
+        "android_client_info": {
+          "package_name": "com.example.darp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgk1ZhzAcCQ-r3yVkuZe27iBxvEw2539M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
