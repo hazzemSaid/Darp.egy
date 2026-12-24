@@ -4,7 +4,6 @@ import android.content.Context
 import android.content.Intent
 import android.graphics.Rect
 import android.os.Bundle
-import android.provider.Settings
 import android.view.MotionEvent
 import android.view.View
 import androidx.activity.enableEdgeToEdge
@@ -17,6 +16,7 @@ import com.example.darp.DarbApplication
 import com.example.darp.MainActivity
 import com.example.darp.R
 import com.example.darp.core.sharedpreferences.OnboardingStore
+import com.example.darp.core.utils.Constants
 import org.maplibre.android.MapLibre
 
 /**
@@ -146,14 +146,12 @@ class OnboardingActivity : AppCompatActivity() {
             context = this,
             heroContainer = findViewById(R.id.heroContainer),
             currentSlide = { currentIndex },
-            animationsEnabled = { animationsEnabled() },
             isFinishing = { isFinishing }
         )
         copy = OnboardingCopy(findViewById(R.id.textScroll))
         dots = OnboardingDots(
             root = findViewById(R.id.pageDots),
-            totalSlides = slides.size,
-            animationsEnabled = { animationsEnabled() }
+            totalSlides = slides.size
         ) { showPage(it) }
         footer = OnboardingFooter(
             root = findViewById(R.id.footer),
@@ -164,7 +162,7 @@ class OnboardingActivity : AppCompatActivity() {
         )
         mapHero.init()
 
-        val restored = savedInstanceState?.getInt(KEY_INDEX, 0) ?: 0
+        val restored = savedInstanceState?.getInt(Constants.ONBOARDING_CURRENT_INDEX, 0) ?: 0
         showPage(restored, animate = savedInstanceState == null)
     }
 
@@ -194,7 +192,7 @@ class OnboardingActivity : AppCompatActivity() {
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
-        outState.putInt(KEY_INDEX, currentIndex)
+        outState.putInt(Constants.ONBOARDING_CURRENT_INDEX, currentIndex)
         if (this::mapHero.isInitialized) mapHero.onSaveInstanceState(outState)
         super.onSaveInstanceState(outState)
     }
@@ -218,7 +216,7 @@ class OnboardingActivity : AppCompatActivity() {
         val useMap = mapHero.applyHeroVisibility()
         mapHero.onSlideChanged(target, useMap)
 
-        val animated = animate && animationsEnabled()
+        val animated = animate && OnboardingAnimations.areEnabled(this)
         mapHero.animateHero(animated && !useMap)
         copy.playEntrance(animated)
     }
@@ -227,19 +225,5 @@ class OnboardingActivity : AppCompatActivity() {
         OnboardingStore(this).setOnboardingCompleted(true)
         startActivity(Intent(this, MainActivity::class.java))
         finish()
-    }
-
-    private fun animationsEnabled(): Boolean = try {
-        Settings.Global.getFloat(
-            contentResolver,
-            Settings.Global.ANIMATOR_DURATION_SCALE,
-            1f
-        ) > 0f
-    } catch (e: Exception) {
-        true
-    }
-
-    private companion object {
-        const val KEY_INDEX = "ob_current_index"
     }
 }

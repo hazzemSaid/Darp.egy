@@ -2,7 +2,6 @@ package com.example.darp.features.onboarding.presentation.view
 
 import android.animation.ValueAnimator
 import android.view.View
-import android.view.animation.PathInterpolator
 import android.widget.FrameLayout
 import com.example.darp.R
 
@@ -10,7 +9,6 @@ import com.example.darp.R
 internal class OnboardingDots(
     root: View,
     private val totalSlides: Int,
-    private val animationsEnabled: () -> Boolean,
     onDotSelected: (Int) -> Unit
 ) {
 
@@ -47,7 +45,7 @@ internal class OnboardingDots(
                 context.getString(R.string.onboarding_screen_of, i + 1, totalSlides)
             touches[i].isSelected = isActive
         }
-        if (!animate || !animationsEnabled()) {
+        if (!animate || !OnboardingAnimations.areEnabled(context)) {
             dots.forEachIndexed { i, dot ->
                 val params = dot.layoutParams as FrameLayout.LayoutParams
                 params.width = if (i == active) activePx else inactivePx
@@ -55,21 +53,8 @@ internal class OnboardingDots(
             }
             return
         }
-        val starts = dots.map { (it.layoutParams as FrameLayout.LayoutParams).width }
         val ends = dots.indices.map { if (it == active) activePx else inactivePx }
-        dotAnimator = ValueAnimator.ofFloat(0f, 1f).apply {
-            duration = 320
-            interpolator = PathInterpolator(0.2f, 0.8f, 0.2f, 1f)
-            addUpdateListener {
-                val fraction = it.animatedValue as Float
-                dots.forEachIndexed { i, dot ->
-                    val params = dot.layoutParams as FrameLayout.LayoutParams
-                    params.width = (starts[i] + (ends[i] - starts[i]) * fraction).toInt()
-                    dot.layoutParams = params
-                }
-            }
-            start()
-        }
+        dotAnimator = OnboardingAnimations.animateDots(dots, ends)
     }
 
     fun cancel() {

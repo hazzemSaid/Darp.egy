@@ -6,7 +6,6 @@ import android.graphics.Canvas
 import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.PathMeasure
-import android.provider.Settings
 import android.util.AttributeSet
 import android.view.View
 import android.view.animation.PathInterpolator
@@ -69,7 +68,7 @@ class OnboardingRouteView @JvmOverloads constructor(
 
     fun startAnimation() {
         cancelAnimators()
-        if (!animationsEnabled()) {
+        if (!OnboardingAnimations.areEnabled(context)) {
             progress = 1f
             pingProgress = 0f
             invalidate()
@@ -119,16 +118,6 @@ class OnboardingRouteView @JvmOverloads constructor(
         pingAnimator?.cancel()
         drawAnimator = null
         pingAnimator = null
-    }
-
-    private fun animationsEnabled(): Boolean = try {
-        Settings.Global.getFloat(
-            context.contentResolver,
-            Settings.Global.ANIMATOR_DURATION_SCALE,
-            1f
-        ) > 0f
-    } catch (e: Exception) {
-        true
     }
 
     override fun onDetachedFromWindow() {

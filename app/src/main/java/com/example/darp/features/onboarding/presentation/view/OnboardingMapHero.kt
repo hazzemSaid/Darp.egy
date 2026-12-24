@@ -43,7 +43,6 @@ internal class OnboardingMapHero(
     private val context: Context,
     heroContainer: View,
     private val currentSlide: () -> Int,
-    private val animationsEnabled: () -> Boolean,
     private val isFinishing: () -> Boolean
 ) {
 
@@ -151,8 +150,7 @@ internal class OnboardingMapHero(
             // First reveal: fade the finished map in over the illustration
             // instead of an abrupt swap.
             mapShownOnce = true
-            mapView.alpha = 0f
-            mapView.animate().alpha(1f).setDuration(450).start()
+            OnboardingAnimations.fadeIn(mapView)
         } else if (useMap) {
             mapView.alpha = 1f
         }
@@ -166,23 +164,7 @@ internal class OnboardingMapHero(
     }
 
     fun animateHero(animated: Boolean) {
-        heroImage.animate().cancel()
-        if (!animated) {
-            heroImage.alpha = 1f
-            heroImage.scaleX = 1f
-            heroImage.scaleY = 1f
-            return
-        }
-        heroImage.alpha = 0.3f
-        heroImage.scaleX = 1.07f
-        heroImage.scaleY = 1.07f
-        heroImage.animate()
-            .alpha(1f)
-            .scaleX(1f)
-            .scaleY(1f)
-            .setDuration(1100)
-            .setInterpolator(PathInterpolator(0.16f, 1f, 0.3f, 1f))
-            .start()
+        OnboardingAnimations.heroIn(heroImage, animated)
     }
 
     // ---------- Map init ----------
@@ -582,7 +564,7 @@ internal class OnboardingMapHero(
     private fun startRouteAnimation() {
         if (!mapReady || isFinishing()) return
         stopRouteAnimation()
-        if (!animationsEnabled()) {
+        if (!OnboardingAnimations.areEnabled(context)) {
             updateRoute(1f)
             return
         }
@@ -641,7 +623,7 @@ internal class OnboardingMapHero(
         leg2.setGeoJson(LineString.fromLngLats(emptyList()))
         moving.setGeoJson(Point.fromLngLat(leg1Points.first().longitude, leg1Points.first().latitude))
         moveCameraFollowing(leg1Points.first(), 13.2f)
-        if (!animationsEnabled()) {
+        if (!OnboardingAnimations.areEnabled(context)) {
             leg1.setGeoJson(LineString.fromLngLats(leg1Points.map { Point.fromLngLat(it.longitude, it.latitude) }))
             leg2.setGeoJson(LineString.fromLngLats(leg2Points.map { Point.fromLngLat(it.longitude, it.latitude) }))
             moving.setGeoJson(Point.fromLngLat(leg2Points.last().longitude, leg2Points.last().latitude))

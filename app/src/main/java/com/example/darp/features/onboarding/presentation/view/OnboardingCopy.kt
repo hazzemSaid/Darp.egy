@@ -1,8 +1,6 @@
 package com.example.darp.features.onboarding.presentation.view
 
-import android.animation.ValueAnimator
 import android.view.View
-import android.view.animation.PathInterpolator
 import android.widget.ScrollView
 import android.widget.TextView
 import com.example.darp.R
@@ -48,38 +46,9 @@ internal class OnboardingCopy(root: View) {
 
     /** Staggered entrance for kicker, title, body, and chips. */
     fun playEntrance(animated: Boolean) {
-        animateRise(kickerRow, delayMs = 300, offsetDp = 8f, durationMs = 300, land = false, animated = animated)
-        animateRise(titleText, delayMs = 380, offsetDp = 18f, durationMs = 520, land = true, animated = animated)
-        animateRise(bodyText, delayMs = 480, offsetDp = 12f, durationMs = 420, land = false, animated = animated)
-        animateRise(featGroup, delayMs = 560, offsetDp = 10f, durationMs = 400, land = false, animated = animated)
-    }
-
-    private fun animateRise(
-        view: View,
-        delayMs: Long,
-        offsetDp: Float,
-        durationMs: Long,
-        land: Boolean,
-        animated: Boolean
-    ) {
-        view.animate().cancel()
-        if (!animated) {
-            view.alpha = 1f
-            view.translationY = 0f
-            return
-        }
-        val offsetPx = offsetDp * context.resources.displayMetrics.density
-        view.alpha = 0f
-        view.translationY = offsetPx
-        view.animate()
-            .alpha(1f)
-            .translationY(0f)
-            .setStartDelay(delayMs)
-            .setDuration(durationMs)
-            .setInterpolator(
-                if (land) PathInterpolator(0.16f, 1f, 0.3f, 1f)
-                else PathInterpolator(0.2f, 0.8f, 0.2f, 1f)
-            )
-            .start()
+        OnboardingAnimations.rise(kickerRow, delayMs = 300, offsetDp = 8f, durationMs = 300, land = false, animated = animated)
+        OnboardingAnimations.rise(titleText, delayMs = 380, offsetDp = 18f, durationMs = 520, land = true, animated = animated)
+        OnboardingAnimations.rise(bodyText, delayMs = 480, offsetDp = 12f, durationMs = 420, land = false, animated = animated)
+        OnboardingAnimations.rise(featGroup, delayMs = 560, offsetDp = 10f, durationMs = 400, land = false, animated = animated)
     }
 }

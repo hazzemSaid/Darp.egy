@@ -6,7 +6,6 @@ import android.graphics.BitmapFactory
 import android.graphics.Canvas
 import android.graphics.Paint
 import android.graphics.RectF
-import android.provider.Settings
 import android.util.AttributeSet
 import android.view.View
 import android.view.animation.OvershootInterpolator
@@ -58,7 +57,7 @@ class OnboardingLogoView @JvmOverloads constructor(
 
     fun startAnimation() {
         cancelAnimators()
-        if (!animationsEnabled()) {
+        if (!OnboardingAnimations.areEnabled(context)) {
             entrance = 1f
             pulse = 0f
             ringPhase = 0f
@@ -112,16 +111,6 @@ class OnboardingLogoView @JvmOverloads constructor(
         ringAnimator = null
     }
 
-    private fun animationsEnabled(): Boolean = try {
-        Settings.Global.getFloat(
-            context.contentResolver,
-            Settings.Global.ANIMATOR_DURATION_SCALE,
-            1f
-        ) > 0f
-    } catch (e: Exception) {
-        true
-    }
-
     override fun onDetachedFromWindow() {
         cancelAnimators()
         super.onDetachedFromWindow()
@@ -139,7 +128,7 @@ class OnboardingLogoView @JvmOverloads constructor(
         val logoRadius = logoSize / 2f
 
         // Expanding rings (two, phase-offset) behind the logo.
-        if (animationsEnabled()) {
+        if (OnboardingAnimations.areEnabled(context)) {
             for (offset in floatArrayOf(0f, 0.5f)) {
                 val phase = (ringPhase + offset) % 1f
                 val radius = logoRadius * (1.08f + 0.55f * phase)
