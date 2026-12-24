@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom navigation menu. Item IDs match the destination IDs in
+     main_nav_graph.xml so setupWithNavController can bind them. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_nav_home"
+        android:title="@string/nav_home" />
+    <item
+        android:id="@+id/mySessionsFragment"
+        android:icon="@drawable/ic_nav_calendar"
+        android:title="@string/nav_my_sessions" />
+    <item
+        android:id="@+id/organizeFragment"
+        android:icon="@drawable/ic_nav_plus"
+        android:title="@string/nav_host" />
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/ic_nav_person"
+        android:title="@string/nav_account" />
+</menu>

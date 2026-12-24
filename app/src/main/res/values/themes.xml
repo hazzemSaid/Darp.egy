@@ -51,6 +51,13 @@
 
     <style name="Theme.Darp" parent="Base.Theme.Darp" />
 
+    <!-- Bottom navigation: the Material3 active indicator takes its tint
+         from colorSecondaryContainer, so the overlay paints it Darb lime
+         (prototype .nav-item.active .nav-ic) without affecting the app theme. -->
+    <style name="DarbBottomNavThemeOverlay">
+        <item name="colorSecondaryContainer">@color/darb_lime</item>
+    </style>
+
     <!-- Text appearances. Direct static Cairo files are used so 800/900 weights
          resolve on API 24/25 too (font-weight in a family needs API 26+).
          Line spacing uses lineSpacingMultiplier (API 16+) instead of the

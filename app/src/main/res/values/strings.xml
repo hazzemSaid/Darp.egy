@@ -69,8 +69,8 @@
 
     <!-- Bottom navigation -->
     <string name="nav_home">الرئيسية</string>
-    <string name="nav_my_sessions">جلساتي</string>
-    <string name="nav_host">استضف</string>
+    <string name="nav_my_sessions">سيشناتي</string>
+    <string name="nav_host">نظّم</string>
     <string name="nav_account">حسابي</string>
 
     <!-- Navigation graph placeholders (temporary bodies until each tab is built) -->

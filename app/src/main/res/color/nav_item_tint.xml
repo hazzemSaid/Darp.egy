@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom navigation icon/label tint: ink when selected, muted otherwise.
+     Both colors are Darb tokens, so this adapts to light/dark themes. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/darb_ink" android:state_checked="true" />
+    <item android:color="@color/darb_muted" />
+</selector>
