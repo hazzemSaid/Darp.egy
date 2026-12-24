@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Darb dark tokens. Dark keeps lime identical; see docs/design-system.md §2.1. -->
+    <color name="darb_bg">#FF15130E</color>
+    <color name="darb_surface">#FF1D1A14</color>
+    <color name="darb_ink">#FFF4EFE2</color>
+    <color name="darb_muted">#FFB7AE9B</color>
+    <color name="darb_border">#FF3A342B</color>
+    <color name="darb_lime">#FFC8F04A</color>
+    <color name="darb_lime_soft">#FF2B321F</color>
+    <color name="darb_field">#FF242019</color>
+    <color name="darb_error">#FFFF9B90</color>
+    <color name="darb_red">#FFFF6B5E</color>
+    <color name="darb_on_dark_muted">#FFCFC7B4</color>
+
+    <!-- Inverse surfaces. -->
+    <color name="darb_inverse_bg">#FF0C0A07</color>
+    <color name="darb_inverse_fg">#FFFBF7EC</color>
+    <color name="darb_inverse_muted">#FFCFC7B4</color>
+    <color name="darb_inverse_track">#FF2A251D</color>
+    <color name="darb_on_ink">#FF171310</color>
+    <color name="darb_on_ink_muted">#FF4F4738</color>
+    <color name="darb_accent_ink">#FF171310</color>
+    <color name="darb_accent_strong">#FF7FD9B6</color>
+
+    <!-- Utility surfaces. -->
+    <color name="darb_track">#FF332E25</color>
+    <color name="darb_field_alt">#FF2A251D</color>
+    <color name="darb_placeholder">#FF8E8472</color>
+    <color name="darb_err_soft">#FF3A211D</color>
+    <color name="darb_err_field">#FF2E1D1A</color>
+    <color name="darb_ok_bg">#FF26351B</color>
+    <color name="darb_ok_fg">#FFCDEFAF</color>
+    <color name="darb_ok_border">#FF48652D</color>
+    <color name="darb_grab">#FF4A4437</color>
+    <color name="darb_media_ph">#FF262119</color>
+    <color name="darb_tag_muted_bg">#FF2A251D</color>
+    <color name="darb_nav_bg">#F715130E</color>
+    <color name="darb_stage_glow">#0DFFFFFF</color>
+
+    <!-- Map palette. -->
+    <color name="darb_map_ground">#FF211D15</color>
+    <color name="darb_map_water">#FF173038</color>
+    <color name="darb_map_road">#FF3D372C</color>
+    <color name="darb_map_minor">#FF2B261E</color>
+    <color name="darb_map_label">#FFB7AE9B</color>
+    <color name="darb_map_route">#FFE8E1CF</color>
+    <color name="darb_map_pin_ring">#FF0C0A07</color>
+    <color name="darb_illus_ink">#FFE6DFCF</color>
+
+    <!-- Session-state palette. -->
+    <color name="darb_rest_bg">#FF332611</color>
+    <color name="darb_rest_fg">#FFFFD9A0</color>
+    <color name="darb_rest_border">#FF6B4E1F</color>
+    <color name="darb_rest_solid">#FFF0B35A</color>
+    <color name="darb_rest_ring">#40F0B35A</color>
+    <color name="darb_sos_bg">#FF3A1D1A</color>
+    <color name="darb_sos_fg">#FFFFB4A8</color>
+    <color name="darb_sos_border">#FF7A3831</color>
+    <color name="darb_sos_solid">#FFFF6B5E</color>
+    <color name="darb_sos_ring">#40FF6B5E</color>
+    <color name="darb_live_ring">#40C8F04A</color>
+    <color name="darb_live_solid">#FFC8F04A</color>
+
+    <!-- Roster status colours. -->
+    <color name="darb_status_arrived">#FF2FA36B</color>
+    <color name="darb_status_on_the_way">#FFD99A2B</color>
+    <color name="darb_status_not_yet">#FF9B917F</color>
+
+    <!-- Avatar tones (data-tone = 0..4). -->
+    <color name="darb_avatar_tone_0">#FF3B3222</color>
+    <color name="darb_avatar_tone_1">#FF2C3A22</color>
+    <color name="darb_avatar_tone_2">#FF3E2A22</color>
+    <color name="darb_avatar_tone_3">#FF272C42</color>
+    <color name="darb_avatar_tone_4">#FF3B2630</color>
+    <color name="darb_avatar_fg">#FFF4EFE2</color>
+
+    <!-- Overlays and media gradients. -->
+    <color name="darb_scrim">#7A000000</color>
+    <color name="darb_media_overlay_start">#E00A0806</color>
+    <color name="darb_media_overlay_end">#000A0806</color>
+    <color name="darb_bg_transparent">#0015130E</color>
+    <color name="darb_focus_ring">#66C8F04A</color>
+</resources>

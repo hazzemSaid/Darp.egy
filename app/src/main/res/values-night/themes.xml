@@ -1,7 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+    <!-- Darb theme (dark). Same Material mapping as light; Darb tokens switch. -->
     <style name="Base.Theme.Darp" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <item name="android:fontFamily">@font/cairo</item>
+        <item name="fontFamily">@font/cairo</item>
+
+        <item name="android:windowBackground">@color/darb_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+
+        <!-- Material 3 color mapping. -->
+        <item name="colorPrimary">@color/darb_lime</item>
+        <item name="colorOnPrimary">@color/darb_accent_ink</item>
+        <item name="colorPrimaryContainer">@color/darb_lime_soft</item>
+        <item name="colorOnPrimaryContainer">@color/darb_ink</item>
+        <item name="colorSecondary">@color/darb_inverse_bg</item>
+        <item name="colorOnSecondary">@color/darb_inverse_fg</item>
+        <item name="colorSecondaryContainer">@color/darb_field_alt</item>
+        <item name="colorOnSecondaryContainer">@color/darb_ink</item>
+        <item name="colorTertiary">@color/darb_accent_strong</item>
+        <item name="colorOnTertiary">@color/darb_on_ink</item>
+        <item name="colorTertiaryContainer">@color/darb_lime_soft</item>
+        <item name="colorOnTertiaryContainer">@color/darb_ink</item>
+        <item name="colorError">@color/darb_error</item>
+        <item name="colorOnError">@color/darb_on_ink</item>
+        <item name="colorErrorContainer">@color/darb_err_soft</item>
+        <item name="colorOnErrorContainer">@color/darb_sos_fg</item>
+
+        <item name="colorSurface">@color/darb_surface</item>
+        <item name="colorOnSurface">@color/darb_ink</item>
+        <item name="colorSurfaceVariant">@color/darb_field_alt</item>
+        <item name="colorOnSurfaceVariant">@color/darb_muted</item>
+        <item name="colorSurfaceInverse">@color/darb_inverse_bg</item>
+        <item name="colorOnSurfaceInverse">@color/darb_inverse_fg</item>
+        <item name="colorOutline">@color/darb_border</item>
+        <item name="colorOutlineVariant">@color/darb_border</item>
+        <item name="colorSurfaceContainerLowest">@color/darb_surface</item>
+        <item name="colorSurfaceContainerLow">@color/darb_field</item>
+        <item name="colorSurfaceContainer">@color/darb_field_alt</item>
+        <item name="colorSurfaceContainerHigh">@color/darb_tag_muted_bg</item>
+        <item name="colorSurfaceContainerHighest">@color/darb_track</item>
     </style>
+
+    <style name="Theme.Darp" parent="Base.Theme.Darp" />
 </resources>

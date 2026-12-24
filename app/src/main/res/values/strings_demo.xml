@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Demo/preview content only. Delete this file (and values-en mirror) for production. -->
+
+    <!-- Demo user -->
+    <string name="content_demo_user_name">سلمى حسن</string>
+    <string name="content_demo_user_initials">س ح</string>
+    <string name="content_demo_user_phone">٠١٠٠١٢٣٤٥٦٧</string>
+    <string name="content_demo_user_email">salma@example.com</string>
+    <string name="content_demo_user_city">القاهرة</string>
+    <string name="content_demo_user_district">المعادي</string>
+    <string name="content_demo_user_joined">منذ ٢٠٢٤</string>
+
+    <!-- Demo emergency contact -->
+    <string name="content_emergency_name">محمد حسن</string>
+    <string name="content_emergency_relation">أخويا</string>
+    <string name="content_emergency_phone">٠١١١٢٣٤٥٦٧٨</string>
+
+    <!-- Upcoming sessions -->
+    <string name="content_session_01_title">جري صباحي على كورنيش النيل</string>
+    <string name="content_session_01_host_name">عمر فاروق</string>
+    <string name="content_session_01_host_initials">ع ف</string>
+    <string name="content_session_01_date_label">السبت • ١٢ يناير</string>
+    <string name="content_session_01_time_label">٧:٠٠ صباحاً</string>
+    <string name="content_session_01_meeting_point">كوبري قصر النيل</string>
+    <string name="content_session_01_meeting_subtitle">عند التمثال، جهة التحرير</string>
+    <string name="content_session_01_distance_label">٨ كم</string>
+    <string name="content_session_01_pace_label">٦:٣٠ /كم</string>
+    <string name="content_session_01_duration_label">٥٥ دقيقة</string>
+    <string name="content_session_01_level_label">كل المستويات</string>
+    <string name="content_session_01_tags">مناسب للمبتدئين • على النيل</string>
+    <string name="content_session_01_notes">هنبدأ بهدوء أول كيلومترين وبعدين نسرّع شوية. لو وصلت متأخر، قابلنا عند علامة الكورنيش بعد الكوبري.</string>
+    <string name="content_session_01_bring_items">مياه • قبعة • حذاء جري مريح</string>
+    <string name="content_session_01_image_alt">مجموعة بتجري على كورنيش النيل وقت الشروق</string>
+
+    <string name="content_session_02_title">ركوب دراجات من المعادي للتجمع</string>
+    <string name="content_session_02_host_name">نور الدين سامي</string>
+    <string name="content_session_02_host_initials">ن س</string>
+    <string name="content_session_02_date_label">الأحد • ١٣ يناير</string>
+    <string name="content_session_02_time_label">٦:٣٠ صباحاً</string>
+    <string name="content_session_02_meeting_point">نادي المعادي</string>
+    <string name="content_session_02_meeting_subtitle">عند البوابة الجانبية</string>
+    <string name="content_session_02_distance_label">٢٤ كم</string>
+    <string name="content_session_02_pace_label">٢٤ كم/س</string>
+    <string name="content_session_02_duration_label">٧٥ دقيقة</string>
+    <string name="content_session_02_level_label">متوسط</string>
+    <string name="content_session_02_tags">خوذة مطلوبة • مجموعة صغيرة</string>
+    <string name="content_session_02_notes">مسار أغلبه طرق واسعة. هنوقف مرة واحدة في المنتصف للمياه والراحة.</string>
+    <string name="content_session_02_bring_items">خوذة • مياه • إصلاح خفيف للعجلة</string>
+    <string name="content_session_02_image_alt">راكبون دراجات على طريق واسع في الصباح الباكر</string>
+
+    <string name="content_session_03_title">جري خفيف في حديقة الأزهر</string>
+    <string name="content_session_03_host_name">مريم علي</string>
+    <string name="content_session_03_host_initials">م ع</string>
+    <string name="content_session_03_date_label">الاثنين • ١٤ يناير</string>
+    <string name="content_session_03_time_label">٥:٣٠ مساءً</string>
+    <string name="content_session_03_meeting_point">بوابة حديقة الأزهر</string>
+    <string name="content_session_03_meeting_subtitle">جنب الكشك الأزرق</string>
+    <string name="content_session_03_distance_label">٥ كم</string>
+    <string name="content_session_03_pace_label">٧:٠٠ /كم</string>
+    <string name="content_session_03_duration_label">٤٠ دقيقة</string>
+    <string name="content_session_03_level_label">مبتدئ</string>
+    <string name="content_session_03_tags">مناسب للمبتدئين • مسار دائري</string>
+    <string name="content_session_03_notes">لفّة خفيفة حوالين الحديقة وبعدين إطالة بسيطة. مناسبة لو لسه بتبدأ.</string>
+    <string name="content_session_03_bring_items">مياه • منشفة صغيرة</string>
+    <string name="content_session_03_image_alt">عدّاؤون في حديقة خضراء وقت المغرب</string>
+
+    <string name="content_session_04_title">لفّة دراجات على الطريق الدائري</string>
+    <string name="content_session_04_host_name">يوسف كريم</string>
+    <string name="content_session_04_host_initials">ي ك</string>
+    <string name="content_session_04_date_label">الثلاثاء • ١٥ يناير</string>
+    <string name="content_session_04_time_label">٦:٠٠ صباحاً</string>
+    <string name="content_session_04_meeting_point">أمام سيتي ستارز</string>
+    <string name="content_session_04_meeting_subtitle">جهة شارع الطيران</string>
+    <string name="content_session_04_distance_label">٣٠ كم</string>
+    <string name="content_session_04_pace_label">٢٨ كم/س</string>
+    <string name="content_session_04_duration_label">٩٠ دقيقة</string>
+    <string name="content_session_04_level_label">متقدم</string>
+    <string name="content_session_04_tags">سرعة عالية • خوذة مطلوبة</string>
+    <string name="content_session_04_notes">لفّة أسرع للمتمرسين. تأكد من المكابح والإطارات قبل ما توصل.</string>
+    <string name="content_session_04_bring_items">خوذة • مياه • أنبوب داخلي احتياطي</string>
+    <string name="content_session_04_image_alt">درّاجون على طريق دائري عند شروق الشمس</string>
+
+    <string name="content_session_05_title">جري مسائي في مدينة نصر</string>
+    <string name="content_session_05_host_name">هدى منصور</string>
+    <string name="content_session_05_host_initials">هـ م</string>
+    <string name="content_session_05_date_label">الأربعاء • ١٦ يناير</string>
+    <string name="content_session_05_time_label">٧:٠٠ مساءً</string>
+    <string name="content_session_05_meeting_point">حديقة الطفل</string>
+    <string name="content_session_05_meeting_subtitle">عند المدخل الرئيسي</string>
+    <string name="content_session_05_distance_label">٦ كم</string>
+    <string name="content_session_05_pace_label">٦:٠٠ /كم</string>
+    <string name="content_session_05_duration_label">٤٥ دقيقة</string>
+    <string name="content_session_05_level_label">متوسط</string>
+    <string name="content_session_05_tags">مساءً • إضاءة خفيفة</string>
+    <string name="content_session_05_notes">جري مسائي خفيف في شوارع مضيئة. هنخلص بإطالة جماعية قصيرة.</string>
+    <string name="content_session_05_bring_items">مياه • شريط عاكس</string>
+    <string name="content_session_05_image_alt">مجموعة تجري في شارع مضيء وقت المساء</string>
+
+    <string name="content_session_06_title">ركوب دراجات لطريق الواحات</string>
+    <string name="content_session_06_host_name">كريم سامح</string>
+    <string name="content_session_06_host_initials">ك س</string>
+    <string name="content_session_06_date_label">الخميس • ١٧ يناير</string>
+    <string name="content_session_06_time_label">٦:٠٠ صباحاً</string>
+    <string name="content_session_06_meeting_point">ميدان الرماية</string>
+    <string name="content_session_06_meeting_subtitle">جنب محطة البنزين</string>
+    <string name="content_session_06_distance_label">٣٨ كم</string>
+    <string name="content_session_06_pace_label">٢٦ كم/س</string>
+    <string name="content_session_06_duration_label">١١٠ دقائق</string>
+    <string name="content_session_06_level_label">متقدم</string>
+    <string name="content_session_06_tags">مسافة طويلة • توقف واحد</string>
+    <string name="content_session_06_notes">مسافة أطول مع توقف واحد في المنتصف. فطارانك الصبح كويس.</string>
+    <string name="content_session_06_bring_items">خوذة • مياه زيادة • سناكس خفيف</string>
+    <string name="content_session_06_image_alt">درّاجون على طريق صحراوي في الصباح</string>
+
+    <!-- Past sessions -->
+    <string name="content_session_07_title">جري السبت الصبح في الزمالك</string>
+    <string name="content_session_07_host_name">ليلى عادل</string>
+    <string name="content_session_07_host_initials">ل ع</string>
+    <string name="content_session_07_date_label">السبت • ٥ يناير</string>
+    <string name="content_session_07_time_label">٧:٠٠ صباحاً</string>
+    <string name="content_session_07_meeting_point">برج القاهرة</string>
+    <string name="content_session_07_meeting_subtitle">عند المدخل الجانبي</string>
+    <string name="content_session_07_distance_label">٧ كم</string>
+    <string name="content_session_07_pace_label">٦:٤٥ /كم</string>
+    <string name="content_session_07_duration_label">٥٠ دقيقة</string>
+    <string name="content_session_07_level_label">كل المستويات</string>
+    <string name="content_session_07_tags">صباح السبت • في الزمالك</string>
+    <string name="content_session_07_notes">لفّة صباحية هادية في الزمالك وبعدين قهوة سريعة.</string>
+    <string name="content_session_07_bring_items">مياه • قبعة</string>
+    <string name="content_session_07_image_alt">عدّاؤون في شارع هادئ بالزمالك في الصباح</string>
+
+    <string name="content_session_08_title">ركوب دراجات مع الغروب في القطامية</string>
+    <string name="content_session_08_host_name">حسن رؤوف</string>
+    <string name="content_session_08_host_initials">ح ر</string>
+    <string name="content_session_08_date_label">الجمعة • ٤ يناير</string>
+    <string name="content_session_08_time_label">٥:٠٠ مساءً</string>
+    <string name="content_session_08_meeting_point">بوينت ٩٠</string>
+    <string name="content_session_08_meeting_subtitle">عند موقف السيارات</string>
+    <string name="content_session_08_distance_label">١٨ كم</string>
+    <string name="content_session_08_pace_label">٢٢ كم/س</string>
+    <string name="content_session_08_duration_label">٦٠ دقيقة</string>
+    <string name="content_session_08_level_label">متوسط</string>
+    <string name="content_session_08_tags">غروب • إضاءة مطلوبة</string>
+    <string name="content_session_08_notes">ركوب وقت الغروب مع إضاءة كويسة بعد العودة.</string>
+    <string name="content_session_08_bring_items">خوذة • إضاءة أمامية وخلفية</string>
+    <string name="content_session_08_image_alt">درّاجون على طريق مفتوح وقت الغروب</string>
+
+    <string name="content_session_09_title">جري ليلي خفيف في حدائق القبة</string>
+    <string name="content_session_09_host_name">نادية فؤاد</string>
+    <string name="content_session_09_host_initials">ن ف</string>
+    <string name="content_session_09_date_label">الخميس • ٣ يناير</string>
+    <string name="content_session_09_time_label">٨:٠٠ مساءً</string>
+    <string name="content_session_09_meeting_point">ميدان حدائق القبة</string>
+    <string name="content_session_09_meeting_subtitle">عند الإشارة الكبيرة</string>
+    <string name="content_session_09_distance_label">٥ كم</string>
+    <string name="content_session_09_pace_label">٧:٣٠ /كم</string>
+    <string name="content_session_09_duration_label">٤٠ دقيقة</string>
+    <string name="content_session_09_level_label">مبتدئ</string>
+    <string name="content_session_09_tags">ليلي • إيقاع خفيف</string>
+    <string name="content_session_09_notes">جري ليلي خفيف ومناسب لأي حد لسه بيبدأ.</string>
+    <string name="content_session_09_bring_items">مياه • ملابس فاتحة</string>
+    <string name="content_session_09_image_alt">عدّاؤون على طريق مضيء في المساء</string>
+
+    <!-- Demo participants -->
+    <string name="content_participant_01_name">أحمد سمير</string>
+    <string name="content_participant_01_initials">أ س</string>
+    <string name="content_participant_02_name">دينا محمود</string>
+    <string name="content_participant_02_initials">د م</string>
+    <string name="content_participant_03_name">كريم وليد</string>
+    <string name="content_participant_03_initials">ك و</string>
+    <string name="content_participant_04_name">سارة نبيل</string>
+    <string name="content_participant_04_initials">س ن</string>
+    <string name="content_participant_05_name">محمد طارق</string>
+    <string name="content_participant_05_initials">م ط</string>
+    <string name="content_participant_06_name">فريدة عماد</string>
+    <string name="content_participant_06_initials">ف ع</string>
+
+    <!-- Demo routes -->
+    <string name="content_route_01_name">كورنيش النيل — مسار مفتوح</string>
+    <string name="content_route_01_note">مسار واسع على النيل مع نسمة صباحية.</string>
+    <string name="content_route_02_name">من المعادي إلى التجمع</string>
+    <string name="content_route_02_note">طريق رئيسي مع توقف واحد في المنتصف.</string>
+    <string name="content_route_03_name">لفّة حديقة الأزهر</string>
+    <string name="content_route_03_note">لفّة دائرية خفيفة مناسبة للمبتدئين.</string>
+
+    <!-- Demo publish defaults -->
+    <string name="content_publish_default_title">جلسة الأسبوع</string>
+    <string name="content_publish_default_notes">جلسة ودودة للجميع. تعال بدري شوية وخلينا نتحرك مع بعض.</string>
+    <string name="content_map_label_nile">النيل</string>
+    <string name="content_map_label_zamalek">الزمالك</string>
+    <string name="content_map_label_maadi">المعادي</string>
+    <string name="content_map_label_haram">الجيزة</string>
+    <string name="content_map_label_nasr">مدينة نصر</string>
+</resources>
