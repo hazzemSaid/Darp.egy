@@ -5,6 +5,23 @@ plugins {
     id("io.sentry.android.gradle") version "6.29.0"
 }
 
+// Reads a KEY=value pair from the project-root .env file (gitignored).
+// Returns an empty string when the file or the key is missing, so builds
+// never break — the onboarding map simply falls back to its illustration.
+fun dotenvValue(name: String): String {
+    val envFile = rootProject.file(".env")
+    if (!envFile.exists()) return ""
+    return envFile.readLines()
+        .map { it.trim() }
+        .firstOrNull { it.startsWith("$name=") }
+        ?.substringAfter("=")
+        ?.trim()
+        ?.trim('"', '\'')
+        .orEmpty()
+}
+
+val maptilerApiKey = dotenvValue("MAPTILER_API_KEY")
+
 android {
     namespace = "com.example.darp"
     compileSdk = 37
@@ -15,8 +32,13 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
+        buildConfigField("String", "MAPTILER_API_KEY", "\"$maptilerApiKey\"")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildFeatures {
+        buildConfig = true
     }
 
     buildTypes {
@@ -38,6 +60,8 @@ dependencies {
     implementation(libs.androidx.constraintlayout)
     implementation(libs.androidx.core.ktx)
     implementation(libs.material)
+    // MapLibre rendering for the MapTiler style used on the onboarding map hero.
+    implementation("org.maplibre.gl:android-sdk:11.11.0")
     testImplementation(libs.junit)
     implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
     androidTestImplementation(libs.androidx.espresso.core)

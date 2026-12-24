@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding hero: live MapTiler map (slides 1–2) under the fallback
+     illustration, bottom fade, and the decorative route (slide 1 fallback).
+     Included by activity_onboarding.xml; MapLibre map logic lives in
+     OnboardingActivity. The MapView stays visible so its GL surface
+     initializes; the illustration covers it when the map is not in use. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/heroContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/darb_media_ph">
+
+    <org.maplibre.android.maps.MapView
+        android:id="@+id/mapView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <ImageView
+        android:id="@+id/illustrationImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/onboarding_slide_1_image_cd"
+        android:scaleType="centerCrop"
+        app:srcCompat="@drawable/onboarding_hero_friends" />
+
+    <!-- Slide 3 only: solid backdrop over the (invisible) map so the
+         animated logo sits on a clean background. -->
+    <View
+        android:id="@+id/logoBackdrop"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/darb_media_ph"
+        android:importantForAccessibility="no"
+        android:visibility="gone" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/darb_onboarding_hero_fade_height"
+        android:layout_gravity="bottom"
+        android:background="@drawable/hero_fade_bottom"
+        android:importantForAccessibility="no" />
+
+    <com.example.darp.features.onboarding.presentation.view.OnboardingRouteView
+        android:id="@+id/routeView"
+        android:layout_width="@dimen/darb_onboarding_route_width"
+        android:layout_height="@dimen/darb_onboarding_route_height"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="@dimen/darb_space_20"
+        android:layout_marginBottom="@dimen/darb_space_4"
+        android:importantForAccessibility="no" />
+
+    <!-- Slide 3 hero: animated Darb logo (no map on the closing slide). -->
+    <com.example.darp.features.onboarding.presentation.view.OnboardingLogoView
+        android:id="@+id/logoView"
+        android:layout_width="@dimen/darb_onboarding_logo_size"
+        android:layout_height="@dimen/darb_onboarding_logo_size"
+        android:layout_gravity="center"
+        android:importantForAccessibility="no"
+        android:visibility="gone" />
+</FrameLayout>

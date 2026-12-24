@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fallback hero illustration (sunrise group run) in the Darb palette.
+     Drop a photo at res/drawable-nodpi/onboarding_hero_run.jpg to replace it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="250dp"
+    android:viewportWidth="400"
+    android:viewportHeight="250">
+    <path
+        android:fillColor="#FFE9CF"
+        android:pathData="M0,0h400v250H0Z" />
+    <path
+        android:fillColor="#F0B35A"
+        android:pathData="M205,196m-76,0a76,76 0,1 0,152 0a76,76 0,1 0,-152 0" />
+    <path
+        android:fillColor="#FFC978"
+        android:pathData="M205,196m-54,0a54,54 0,1 0,108 0a54,54 0,1 0,-108 0" />
+    <!-- skyline -->
+    <path
+        android:fillColor="#5F5747"
+        android:pathData="M0,250V168h34v-28h26v28h30V146h38v46h28v-34h34v34h32V156h36v36h30v-26h34v26h78v58Z" />
+    <!-- road -->
+    <path
+        android:fillColor="#171310"
+        android:pathData="M0,198h400v52H0Z" />
+    <path
+        android:fillColor="#FAF3E3"
+        android:pathData="M18,220h42v6H18Z M96,220h42v6H96Z M174,220h42v6h-42Z M252,220h42v6h-42Z M330,220h42v6h-42Z" />
+    <!-- shadows -->
+    <path
+        android:fillColor="#26000000"
+        android:pathData="M96,208m-30,0a30,6 0,1 0,60 0a30,6 0,1 0,-60 0M205,214m-38,0a38,7 0,1 0,76 0a38,7 0,1 0,-76 0M316,208m-28,0a28,6 0,1 0,56 0a28,6 0,1 0,-56 0" />
+    <!-- side runners -->
+    <group
+        android:scaleX="3.4"
+        android:scaleY="3.4"
+        android:translateX="58"
+        android:translateY="128">
+        <path
+            android:fillColor="#171310"
+            android:pathData="M15,4.5m-1.9,0a1.9,1.9 0,1 0,3.8 0a1.9,1.9 0,1 0,-3.8 0" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M13.5,9.2L10,12.4l2.6,2.4-2,4.7M13.5,9.2l3.3,1.8 1.2,3M10,12.4L6.8,11"
+            android:strokeWidth="1.9"
+            android:strokeColor="#171310"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+    <group
+        android:scaleX="3.4"
+        android:scaleY="3.4"
+        android:translateX="282"
+        android:translateY="130">
+        <path
+            android:fillColor="#171310"
+            android:pathData="M15,4.5m-1.9,0a1.9,1.9 0,1 0,3.8 0a1.9,1.9 0,1 0,-3.8 0" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M13.5,9.2L10,12.4l2.6,2.4-2,4.7M13.5,9.2l3.3,1.8 1.2,3M10,12.4L6.8,11"
+            android:strokeWidth="1.9"
+            android:strokeColor="#171310"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+    <!-- lead runner against the sun -->
+    <group
+        android:scaleX="5"
+        android:scaleY="5"
+        android:translateX="150"
+        android:translateY="102">
+        <path
+            android:fillColor="#171310"
+            android:pathData="M15,4.5m-1.9,0a1.9,1.9 0,1 0,3.8 0a1.9,1.9 0,1 0,-3.8 0" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M13.5,9.2L10,12.4l2.6,2.4-2,4.7M13.5,9.2l3.3,1.8 1.2,3M10,12.4L6.8,11"
+            android:strokeWidth="1.9"
+            android:strokeColor="#171310"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

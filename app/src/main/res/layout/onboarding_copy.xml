@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding slide copy + feature chips.
+     Included by activity_onboarding.xml; constraints live on the <include>. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/textScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:overScrollMode="never"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/darb_screen_padding_start"
+        android:paddingTop="@dimen/darb_space_20"
+        android:paddingEnd="@dimen/darb_screen_padding_end">
+
+        <LinearLayout
+            android:id="@+id/kickerRow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="@dimen/darb_onboarding_kicker_dot_size"
+                android:layout_height="@dimen/darb_onboarding_kicker_dot_size"
+                android:background="@drawable/bg_lime_dot" />
+
+            <TextView
+                android:id="@+id/kickerText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/darb_space_8"
+                android:textAppearance="@style/TextAppearance.Darb.OnboardingKicker"
+                tools:text="@string/onboarding_slide_1_kicker" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/darb_space_8"
+            android:textAppearance="@style/TextAppearance.Darb.OnboardingTitle"
+            tools:text="@string/onboarding_slide_1_title" />
+
+        <TextView
+            android:id="@+id/bodyText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/darb_space_10"
+            android:textAppearance="@style/TextAppearance.Darb.OnboardingLede"
+            tools:text="@string/onboarding_slide_1_body" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/featGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/darb_space_14"
+            app:chipSpacingHorizontal="@dimen/darb_space_8"
+            app:chipSpacingVertical="@dimen/darb_space_8">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/featChip1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="false"
+                android:focusable="false"
+                android:textAppearance="@style/TextAppearance.Darb.FeatureChip"
+                app:chipBackgroundColor="@color/darb_surface"
+                app:chipIcon="@drawable/ic_ob_run"
+                app:chipIconSize="@dimen/darb_space_16"
+                app:chipMinHeight="@dimen/darb_onboarding_feat_chip_height"
+                app:chipStrokeColor="@color/darb_border"
+                app:chipStrokeWidth="@dimen/darb_border_width"
+                tools:text="@string/onboarding_slide_1_feat_1" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/featChip2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="false"
+                android:focusable="false"
+                android:textAppearance="@style/TextAppearance.Darb.FeatureChip"
+                app:chipBackgroundColor="@color/darb_surface"
+                app:chipIcon="@drawable/ic_ob_levels"
+                app:chipIconSize="@dimen/darb_space_16"
+                app:chipMinHeight="@dimen/darb_onboarding_feat_chip_height"
+                app:chipStrokeColor="@color/darb_border"
+                app:chipStrokeWidth="@dimen/darb_border_width"
+                tools:text="@string/onboarding_slide_1_feat_2" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/featChip3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="false"
+                android:focusable="false"
+                android:textAppearance="@style/TextAppearance.Darb.FeatureChip"
+                app:chipBackgroundColor="@color/darb_surface"
+                app:chipIcon="@drawable/ic_ob_tag"
+                app:chipIconSize="@dimen/darb_space_16"
+                app:chipMinHeight="@dimen/darb_onboarding_feat_chip_height"
+                app:chipStrokeColor="@color/darb_border"
+                app:chipStrokeWidth="@dimen/darb_border_width"
+                tools:text="@string/onboarding_slide_1_feat_3" />
+        </com.google.android.material.chip.ChipGroup>
+    </LinearLayout>
+</ScrollView>
