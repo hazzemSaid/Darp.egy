@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Person icon for the Profile tab (prototype .nav-ic account). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M12,8m-4,0a4,4 0,1 0,8 0a4,4 0,1 0,-8 0M4.5,20.5c1.6,-3.2 4.3,-4.7 7.5,-4.7s5.9,1.5 7.5,4.7"
+        android:strokeWidth="1.9"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

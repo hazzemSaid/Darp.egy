@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Main navigation graph (single-activity).
+  Home is the start destination. The three tab destinations use the same
+  IDs as the future bottom-navigation menu items, so
+  BottomNavigationView.setupWithNavController can bind them directly.
+  Session details is pushed on top of Home and takes a sessionId argument.
+  Destination layouts are placeholders until each screen is built.
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.darp.features.home.presentation.view.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_details"
+            app:destination="@id/sessionDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/sessionDetailsFragment"
+        android:name="com.example.darp.features.home.presentation.view.SessionDetailsFragment"
+        android:label="@string/details_about_title"
+        tools:layout="@layout/fragment_session_details">
+        <argument
+            android:name="sessionId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/mySessionsFragment"
+        android:name="com.example.darp.features.mysessions.presentation.view.MySessionsFragment"
+        android:label="@string/nav_my_sessions"
+        tools:layout="@layout/fragment_tab_placeholder" />
+
+    <fragment
+        android:id="@+id/organizeFragment"
+        android:name="com.example.darp.features.organize.presentation.view.OrganizeFragment"
+        android:label="@string/nav_host"
+        tools:layout="@layout/fragment_tab_placeholder" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.darp.features.profile.presentation.view.ProfileFragment"
+        android:label="@string/nav_account"
+        tools:layout="@layout/fragment_tab_placeholder" />
+
+</navigation>
