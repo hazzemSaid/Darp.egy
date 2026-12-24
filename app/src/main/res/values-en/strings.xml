@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Darb UI copy. English (LTR) mirror of values/strings.xml. -->
+
+    <string name="app_name">Darb</string>
+    <string name="brand_name">Darb</string>
+    <string name="brand_tagline">Run and ride with people who love to move</string>
+
+    <!-- Common actions and states -->
+    <string name="common_back">Back</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_close">Close</string>
+    <string name="common_confirm">Confirm</string>
+    <string name="common_continue">Continue</string>
+    <string name="common_save">Save</string>
+    <string name="common_done">Done</string>
+    <string name="common_retry">Retry</string>
+    <string name="common_skip">Skip</string>
+    <string name="common_ok">OK</string>
+    <string name="common_yes">Yes</string>
+    <string name="common_no">No</string>
+    <string name="common_edit">Edit</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_remove">Remove</string>
+    <string name="common_add">Add</string>
+    <string name="common_change">Change</string>
+    <string name="common_search">Search</string>
+    <string name="common_see_all">See all</string>
+    <string name="common_view_all">View all</string>
+    <string name="common_load_more">Load more</string>
+    <string name="common_loading">Loading…</string>
+    <string name="common_saving">Saving…</string>
+    <string name="common_submitting">Submitting…</string>
+    <string name="common_please_wait">One moment…</string>
+    <string name="common_error_generic">Something went wrong. Please try again.</string>
+    <string name="common_offline_title">You’re offline</string>
+    <string name="common_offline_body">We can’t load new data right now. Connect to the internet and try again.</string>
+    <string name="common_try_again">Try again</string>
+    <string name="common_all">All</string>
+    <string name="common_none">None</string>
+    <string name="common_optional">Optional</string>
+    <string name="common_required">Required</string>
+
+    <!-- Accessibility / content descriptions -->
+    <string name="cd_back">Back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_search_sessions">Search sessions</string>
+    <string name="cd_filter">Filters</string>
+    <string name="cd_view_list">List view</string>
+    <string name="cd_view_map">Map view</string>
+    <string name="cd_add_seat">Add a seat</string>
+    <string name="cd_remove_seat">Remove a seat</string>
+    <string name="cd_show_password">Show password</string>
+    <string name="cd_hide_password">Hide password</string>
+    <string name="cd_remove_chip">Remove %1$s</string>
+    <string name="cd_avatar_for">Avatar for %1$s</string>
+    <string name="cd_session_image">Image for %1$s session</string>
+    <string name="cd_participant_avatar">Avatar for %1$s</string>
+    <string name="cd_route_map_thumbnail">Route map thumbnail</string>
+    <string name="cd_live_location">Your live location on the map</string>
+    <string name="cd_map_pin">Map pin</string>
+    <string name="cd_check_circle">Selected</string>
+    <string name="cd_selected">Selected</string>
+    <string name="cd_not_selected">Not selected</string>
+    <string name="cd_progress_1_of_2">Step %1$d of %2$d</string>
+    <string name="cd_mascot_runner">Running mascot wearing race bib number 1</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_my_sessions">My sessions</string>
+    <string name="nav_host">Host</string>
+    <string name="nav_account">Account</string>
+
+    <!-- Onboarding (copy from the enhanced prototype's 3-screen welcome flow) -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_start">Let’s start</string>
+    <string name="onboarding_browse_nearby">Browse sessions near you</string>
+    <string name="onboarding_signin_link">Have an account? Sign in</string>
+    <string name="onboarding_screen_of">Screen %1$d of %2$d</string>
+    <string name="onboarding_slide_1_kicker">Welcome to Darb</string>
+    <string name="onboarding_slide_1_title">Head out with a group near you</string>
+    <string name="onboarding_slide_1_body">Run and bike sessions in your area. Come alone, find your group, and nobody gets left behind.</string>
+    <string name="onboarding_slide_1_feat_1">Run &amp; bike</string>
+    <string name="onboarding_slide_1_feat_2">All levels</string>
+    <string name="onboarding_slide_1_feat_3">Free</string>
+    <string name="onboarding_slide_1_image_cd">Three friends smiling together</string>
+    <string name="onboarding_slide_2_kicker">Nice stops along the way</string>
+    <string name="onboarding_slide_2_title">Stop. Snap. Keep going</string>
+    <string name="onboarding_slide_2_body">A Darb session is more than running: we start with a group photo at the meet-up point, cool down midway with a drink, and roll on to the finish with good vibes all the way. Small stops, big energy.</string>
+    <string name="onboarding_slide_2_feat_1">Group photo</string>
+    <string name="onboarding_slide_2_feat_2">Coffee midway</string>
+    <string name="onboarding_slide_2_feat_3">Good vibes only</string>
+    <string name="onboarding_slide_2_image_cd">A map of Alexandria Corniche with camera, coffee and sparkle spots along the route</string>
+    <string name="onboarding_slide_3_kicker">Your safety first</string>
+    <string name="onboarding_slide_3_title">Nobody gets left behind</string>
+    <string name="onboarding_slide_3_body">We start together, stop together, and finish together — the host sees who arrived and who’s running late, and help is always one tap away.</string>
+    <string name="onboarding_slide_3_feat_1">Check-in</string>
+    <string name="onboarding_slide_3_feat_2">Live tracking</string>
+    <string name="onboarding_slide_3_feat_3">SOS button</string>
+    <string name="onboarding_slide_3_image_cd">The Darb logo in the center, animating to celebrate your arrival</string>
+
+    <!-- Auth -->
+    <string name="auth_welcome_title">Welcome to Darb</string>
+    <string name="auth_welcome_lede">Sign in to book sessions and follow your bookings.</string>
+    <string name="auth_login_title">Sign in</string>
+    <string name="auth_login_lede">Welcome back. Fill in your details to continue.</string>
+    <string name="auth_signup_title">Create an account</string>
+    <string name="auth_signup_lede">We just need a few details to set up your account.</string>
+    <string name="auth_or">or</string>
+    <string name="auth_continue_as_guest">Continue as guest</string>
+    <string name="auth_guest_hint_title">You can browse as a guest</string>
+    <string name="auth_guest_hint_body">Browse sessions and the map without an account. You will need to sign in to book or host a session.</string>
+    <string name="auth_guest_hint_dismiss">Got it</string>
+    <string name="auth_phone_label">Mobile number</string>
+    <string name="auth_phone_hint">Mobile number</string>
+    <string name="auth_phone_placeholder">Enter your mobile number</string>
+    <string name="auth_phone_prefix">+20</string>
+    <string name="auth_password_label">Password</string>
+    <string name="auth_password_hint">Password</string>
+    <string name="auth_password_placeholder">Enter your password</string>
+    <string name="auth_forgot_password">Forgot password?</string>
+    <string name="auth_login_cta">Sign in</string>
+    <string name="auth_signup_cta">Create account</string>
+    <string name="auth_no_account">Don’t have an account yet?</string>
+    <string name="auth_have_account">Already have an account?</string>
+    <string name="auth_create_account_link">Create account</string>
+    <string name="auth_login_link">Sign in</string>
+    <string name="auth_terms_before">By signing up, you agree to the </string>
+    <string name="auth_terms_link">Terms</string>
+    <string name="auth_terms_middle"> and the </string>
+    <string name="auth_privacy_link">Privacy Policy</string>
+    <string name="auth_terms_after"> of Darb.</string>
+    <string name="auth_logout">Log out</string>
+    <string name="auth_logout_confirm_title">Log out of your account?</string>
+    <string name="auth_logout_confirm_body">You will need to sign in again to book or host a session.</string>
+    <string name="auth_logout_confirm_cta">Log out</string>
+
+    <!-- Validation -->
+    <string name="validation_field_required">This field is required.</string>
+    <string name="validation_name_too_short">Enter your full name.</string>
+    <string name="validation_phone_invalid">Enter a valid mobile number.</string>
+    <string name="validation_email_invalid">Enter a valid email address.</string>
+    <string name="validation_password_required">Enter your password.</string>
+    <string name="validation_password_too_short">Password is too short. Use at least 8 characters.</string>
+    <string name="validation_password_needs_letter">Password must include at least one letter.</string>
+    <string name="validation_password_needs_number">Password must include at least one number.</string>
+    <string name="validation_password_mismatch">Passwords do not match.</string>
+    <string name="validation_confirm_password_label">Confirm password</string>
+    <string name="validation_confirm_password_placeholder">Enter your password again</string>
+    <string name="pw_rule_length">At least 8 characters</string>
+    <string name="pw_rule_letter">At least one letter</string>
+    <string name="pw_rule_number">At least one number</string>
+    <string name="pw_rule_match">Confirmation matches your password</string>
+    <string name="validation_date_required">Pick a date.</string>
+    <string name="validation_time_required">Pick a time.</string>
+    <string name="validation_meeting_point_required">Pick a meeting point.</string>
+    <string name="validation_route_required">Pick or draw a route.</string>
+    <string name="validation_title_required">Give your session a title.</string>
+    <string name="validation_seats_invalid">Pick a valid seat count.</string>
+
+    <!-- Error summary (see plurals below for the count line) -->
+    <string name="error_summary_title">Please review these fields:</string>
+    <string name="error_summary_go_to_field">Go to %1$s field</string>
+
+    <!-- OTP and verification -->
+    <string name="otp_title">Verify your number</string>
+    <string name="otp_lede">We sent a 4-digit code to %1$s. Enter it exactly as shown.</string>
+    <string name="otp_code_label">Verification code</string>
+    <string name="otp_digit_label">Digit %1$d of %2$d</string>
+    <string name="otp_resend">Resend code</string>
+    <string name="otp_resend_in">Resend in %1$d seconds</string>
+    <string name="otp_verify_cta">Verify code</string>
+    <string name="otp_change_number">Change number</string>
+    <string name="otp_error_incomplete">Enter the full code.</string>
+    <string name="otp_error_invalid">That code is not correct. Try again.</string>
+    <string name="otp_error_expired">This code has expired. Request a new one.</string>
+    <string name="otp_success_title">Number verified</string>
+    <string name="otp_success_body">Great, let’s finish setting up your account.</string>
+    <string name="verify_success_title">Verified!</string>
+    <string name="verify_success_body">Your number is confirmed. Let’s finish setting up your account.</string>
+    <string name="verify_success_cta">Finish account setup</string>
+    <string name="verify_success_check_label">Success check</string>
+
+    <!-- Auth gate / pending actions -->
+    <string name="auth_gate_title">Sign in first</string>
+    <string name="auth_gate_body">You need to sign in to continue. We will return you to the same place after signing in.</string>
+    <string name="auth_gate_pending_booking">To book the %1$s session</string>
+    <string name="auth_gate_pending_details">To view session details</string>
+    <string name="auth_gate_pending_publish">To publish your session</string>
+    <string name="auth_gate_pending_live">To start the live session</string>
+    <string name="auth_gate_cta">Sign in</string>
+    <string name="auth_gate_create_account">Create a new account</string>
+
+    <!-- Profile setup -->
+    <string name="profile_setup_title">Welcome to Darb</string>
+    <string name="profile_setup_lede">Complete your details so we can show sessions that fit your level and area.</string>
+    <string name="profile_setup_step_of">Step %1$d of %2$d</string>
+    <string name="profile_setup_step_basic">Your basics</string>
+    <string name="profile_setup_step_activity">Activity level</string>
+    <string name="profile_setup_step_safety">Emergency contact</string>
+    <string name="profile_setup_step_review">Review your account</string>
+    <string name="profile_setup_cta_continue">Continue</string>
+    <string name="profile_setup_cta_finish">Finish setup</string>
+    <string name="profile_setup_skip">You can finish later</string>
+    <string name="profile_first_name_label">First name</string>
+    <string name="profile_last_name_label">Last name</string>
+    <string name="profile_full_name_label">Full name</string>
+    <string name="profile_full_name_placeholder">Enter your name</string>
+    <string name="profile_gender_label">Gender</string>
+    <string name="profile_gender_female">Female</string>
+    <string name="profile_gender_male">Male</string>
+    <string name="profile_gender_prefer_not_to_say">Prefer not to say</string>
+    <string name="profile_birth_year_label">Birth year</string>
+    <string name="profile_city_label">City</string>
+    <string name="profile_district_label">District or area</string>
+    <string name="profile_height_label">Height (cm)</string>
+    <string name="profile_weight_label">Weight (kg)</string>
+    <string name="profile_activity_goal_label">What’s your goal?</string>
+    <string name="profile_activity_goal_hint">This helps us suggest sessions that fit you.</string>
+    <string name="profile_level_beginner">Beginner</string>
+    <string name="profile_level_intermediate">Intermediate</string>
+    <string name="profile_level_advanced">Advanced</string>
+    <string name="profile_preferred_activity_label">Preferred activity</string>
+    <string name="profile_preferred_pace_label">Preferred pace</string>
+    <string name="profile_emergency_name_label">Emergency contact name</string>
+    <string name="profile_emergency_relation_label">Relationship</string>
+    <string name="profile_emergency_phone_label">Emergency contact number</string>
+    <string name="profile_emergency_hint">We only use this number in emergencies during sessions.</string>
+    <string name="profile_photo_add">Add photo</string>
+    <string name="profile_photo_change">Change photo</string>
+    <string name="profile_photo_remove">Remove photo</string>
+    <string name="profile_photo_hint">Your photo is shown to the group in your session.</string>
+
+    <!-- Home, search, filters, list/map -->
+    <string name="home_title">Discover sessions near you</string>
+    <string name="home_subtitle">Running and cycling with groups in your area.</string>
+    <string name="home_search_hint">Search by title, host, or place</string>
+    <string name="home_filters_button">Filters</string>
+    <string name="home_view_list">List</string>
+    <string name="home_view_map">Map</string>
+    <string name="home_results_live_region">Session list updated</string>
+    <string name="home_empty_title">No matching sessions yet</string>
+    <string name="home_empty_body">Try changing the filters or widening your search.</string>
+    <string name="home_empty_cta">Clear filters</string>
+    <string name="home_offline_title">We couldn’t load sessions</string>
+    <string name="home_offline_body">Connect to the internet and try again.</string>
+    <string name="home_joined_count_label">%1$d joined</string>
+    <string name="home_featured_badge">Featured</string>
+    <string name="home_live_badge">Live now</string>
+    <string name="home_starting_soon_badge">Starting soon</string>
+
+    <string name="filter_title">Filters</string>
+    <string name="filter_clear_all">Clear all</string>
+    <string name="filter_apply">Show %1$d sessions</string>
+    <string name="filter_apply_generic">Apply filters</string>
+    <string name="filter_activity_label">Activity</string>
+    <string name="filter_activity_all">All activities</string>
+    <string name="filter_activity_running">Running</string>
+    <string name="filter_activity_cycling">Cycling</string>
+    <string name="filter_when_label">When?</string>
+    <string name="filter_when_any">Any time</string>
+    <string name="filter_when_today">Today</string>
+    <string name="filter_when_tomorrow">Tomorrow</string>
+    <string name="filter_when_this_week">This week</string>
+    <string name="filter_when_weekend">Weekend</string>
+    <string name="filter_distance_label">Distance from you</string>
+    <string name="filter_distance_any">Any distance</string>
+    <string name="filter_distance_5km">Up to 5 km</string>
+    <string name="filter_distance_10km">Up to 10 km</string>
+    <string name="filter_distance_25km">Up to 25 km</string>
+    <string name="filter_level_label">Level</string>
+    <string name="filter_level_all">All levels</string>
+    <string name="filter_level_beginner">Beginner friendly</string>
+    <string name="filter_only_available_seats">Available seats only</string>
+    <string name="filter_beginner_friendly">Beginner friendly</string>
+    <string name="filter_near_me">Near me</string>
+
+    <!-- Session details -->
+    <string name="details_kicker_upcoming">Upcoming session</string>
+    <string name="details_kicker_live">Live now</string>
+    <string name="details_kicker_ended">Session ended</string>
+    <string name="details_kicker_cancelled">Session cancelled</string>
+    <string name="details_kicker_full">Session full</string>
+    <string name="details_book_cta">Book your seat</string>
+    <string name="details_edit_booking_cta">Edit booking</string>
+    <string name="details_join_waitlist_cta">Join waitlist</string>
+    <string name="details_leave_waitlist_cta">Leave waitlist</string>
+    <string name="details_cancel_booking_cta">Cancel booking</string>
+    <string name="details_already_booked">You already booked your seat</string>
+    <string name="details_on_waitlist">You are on the waitlist</string>
+    <string name="details_booking_closed">Booking is closed for this session</string>
+    <string name="details_session_cancelled">This session was cancelled</string>
+    <string name="details_session_full">This session is full</string>
+    <string name="details_hosted_by">Hosted by %1$s</string>
+    <string name="details_organizer_label">Organizer</string>
+    <string name="details_about_title">About this session</string>
+    <string name="details_meeting_point_label">Meeting point</string>
+    <string name="details_route_label">Route</string>
+    <string name="details_distance_label">Distance</string>
+    <string name="details_pace_label">Pace</string>
+    <string name="details_duration_label">Duration</string>
+    <string name="details_start_time_label">Start time</string>
+    <string name="details_end_time_label">Expected end time</string>
+    <string name="details_level_label">Level</string>
+    <string name="details_notes_title">Host notes</string>
+    <string name="details_bring_title">What to bring</string>
+    <string name="details_participants_title">Participants</string>
+    <string name="details_show_participants">Show participants</string>
+    <string name="details_map_label">Route on map</string>
+    <string name="details_directions">Directions</string>
+    <string name="details_share">Share</string>
+    <string name="details_report">Report</string>
+    <string name="details_seats_progress_label">Seats booked</string>
+    <string name="details_seats_of">%1$d of %2$d</string>
+
+    <!-- Booking confirmation -->
+    <string name="booking_title">Booking confirmation</string>
+    <string name="booking_success_title">Your seat is booked</string>
+    <string name="booking_success_body">Your seat is confirmed for %1$s on %2$s at %3$s.</string>
+    <string name="booking_seat_confirmed">Seat confirmed</string>
+    <string name="booking_add_to_calendar">Add to calendar</string>
+    <string name="booking_view_session">View session</string>
+    <string name="booking_back_home">Back to home</string>
+    <string name="booking_waitlist_title">You are on the waitlist</string>
+    <string name="booking_waitlist_body">We will notify you if a seat opens for %1$s.</string>
+    <string name="booking_arrive_early">Arrive 10 minutes before the start.</string>
+
+    <!-- My sessions -->
+    <string name="my_sessions_title">My sessions</string>
+    <string name="my_sessions_tab_upcoming">Upcoming</string>
+    <string name="my_sessions_tab_past">Past</string>
+    <string name="my_sessions_tab_hosted">Hosting</string>
+    <string name="my_sessions_empty_upcoming_title">No upcoming sessions yet</string>
+    <string name="my_sessions_empty_upcoming_body">Book a session from Home and it will appear here.</string>
+    <string name="my_sessions_empty_past_title">No past sessions yet</string>
+    <string name="my_sessions_empty_past_body">Sessions you attend and finish will appear here.</string>
+    <string name="my_sessions_empty_hosted_title">You have not hosted yet</string>
+    <string name="my_sessions_empty_hosted_body">Publish your first session and invite people to join.</string>
+    <string name="my_sessions_empty_cta_browse">Browse sessions</string>
+    <string name="my_sessions_empty_cta_host">Host a session</string>
+    <string name="my_sessions_state_host">You host this</string>
+    <string name="my_sessions_state_live">Live</string>
+    <string name="my_sessions_state_checkin">Check-in is open</string>
+    <string name="my_sessions_state_rest">On a break</string>
+    <string name="my_sessions_state_sos">Emergency</string>
+    <string name="my_sessions_state_ended">Ended</string>
+    <string name="my_sessions_state_cancelled">Cancelled</string>
+
+    <!-- Session day and live states -->
+    <string name="session_day_greeting">Hi, %1$s</string>
+    <string name="state_upcoming_kicker">Not yet</string>
+    <string name="state_upcoming_title">Coming up</string>
+    <string name="state_upcoming_body">Get ready and arrive on time.</string>
+    <string name="state_soon_kicker">Starting soon</string>
+    <string name="state_soon_title">Almost time</string>
+    <string name="state_soon_body">Head to the meeting point and get ready.</string>
+    <string name="state_checkin_kicker">Check-in</string>
+    <string name="state_checkin_title">We are gathering now</string>
+    <string name="state_checkin_body">Check in so the host knows you arrived.</string>
+    <string name="state_live_kicker">Live</string>
+    <string name="state_live_title">Session is live</string>
+    <string name="state_live_body">Enjoy the movement and stay with the group.</string>
+    <string name="state_rest_kicker">Break</string>
+    <string name="state_rest_title">Short break</string>
+    <string name="state_rest_body">The clock is paused. Rest and rejoin when we continue.</string>
+    <string name="state_sos_kicker">Emergency</string>
+    <string name="state_sos_title">Need help?</string>
+    <string name="state_sos_body">Notify the host and call emergency services if needed.</string>
+    <string name="state_ended_kicker">Finished</string>
+    <string name="state_ended_title">Session ended</string>
+    <string name="state_ended_body">Thanks for joining. See your summary.</string>
+    <string name="state_cancelled_kicker">Cancelled</string>
+    <string name="state_cancelled_title">This session was cancelled</string>
+    <string name="state_cancelled_body">Find another nearby session.</string>
+
+    <string name="session_action_im_here">I’m here</string>
+    <string name="session_action_running_late">Running late</string>
+    <string name="session_action_cancel_booking">Cancel booking</string>
+    <string name="session_action_start_live">Start session</string>
+    <string name="session_action_end_session">End session</string>
+    <string name="session_action_pause_rest">Take a break</string>
+    <string name="session_action_resume">Resume session</string>
+    <string name="session_action_report_sos">Report emergency</string>
+    <string name="session_action_hold_sos">Press and hold for emergency</string>
+    <string name="session_action_im_safe">I’m safe</string>
+    <string name="session_action_resolved">Resolved</string>
+    <string name="session_action_call_host">Call host</string>
+    <string name="session_action_message_host">Message host</string>
+    <string name="session_action_open_map">Open map</string>
+    <string name="session_action_view_summary">View summary</string>
+    <string name="session_action_leave_early">Leave early</string>
+    <string name="session_action_i_am_host">You host this session</string>
+
+    <string name="countdown_starts_in">Starts in %1$s</string>
+    <string name="countdown_elapsed">Elapsed %1$s</string>
+    <string name="countdown_h_mm">%1$d h %2$d m</string>
+    <string name="countdown_m_ss">%1$d:%2$02d</string>
+    <string name="countdown_h_mm_ss">%1$d:%2$02d:%3$02d</string>
+
+    <string name="live_elapsed_label">Time</string>
+    <string name="live_distance_label">Distance</string>
+    <string name="live_pace_label">Pace</string>
+    <string name="live_stops_label">Stops</string>
+    <string name="live_banner_rest_body">Short break — resuming soon</string>
+    <string name="live_banner_sos_body">Emergency — I need help</string>
+    <string name="live_go_button_label">Go</string>
+
+    <string name="people_title">Group</string>
+    <string name="people_empty_title">No one has arrived yet</string>
+    <string name="people_empty_body">Participants will appear here once they arrive.</string>
+    <string name="roster_status_arrived">Arrived</string>
+    <string name="roster_status_on_the_way">On the way</string>
+    <string name="roster_status_not_yet">Not yet</string>
+    <string name="roster_status_you">You</string>
+    <string name="roster_status_host">Host</string>
+
+    <!-- Rest and SOS sheets -->
+    <string name="rest_sheet_title">Take a break?</string>
+    <string name="rest_sheet_body">The clock will pause and the group will be notified.</string>
+    <string name="rest_sheet_cta">Start break</string>
+    <string name="rest_resume_now">Resume now</string>
+    <string name="sos_sheet_title">Report emergency</string>
+    <string name="sos_sheet_body">We will notify the host right away and share your location with the group.</string>
+    <string name="sos_call_emergency">Call emergency services</string>
+    <string name="sos_notify_host">Notify host</string>
+    <string name="sos_im_safe">I’m safe</string>
+    <string name="sos_hold_hint">Press and hold for about one second.</string>
+    <string name="sos_resolved_title">All clear</string>
+    <string name="sos_resolved_body">Thanks. We will tell the group you are OK.</string>
+
+    <!-- Summary -->
+    <string name="summary_complete_kicker">You did it!</string>
+    <string name="summary_complete_title">Great session</string>
+    <string name="summary_complete_lede">You finished %1$s. Strong work!</string>
+    <string name="summary_partial_kicker">So close</string>
+    <string name="summary_partial_title">Good effort</string>
+    <string name="summary_partial_lede">You left %1$s early, but you still put in the work.</string>
+    <string name="summary_past_kicker">From before</string>
+    <string name="summary_past_title">Session summary</string>
+    <string name="summary_past_lede">Here is your summary for %1$s.</string>
+    <string name="summary_host_kicker">Session ended</string>
+    <string name="summary_host_title">Thanks for hosting</string>
+    <string name="summary_host_lede">The session is over. See how the group did.</string>
+    <string name="summary_stats_distance_label">Distance</string>
+    <string name="summary_stats_duration_label">Duration</string>
+    <string name="summary_stats_pace_label">Average pace</string>
+    <string name="summary_streak_title">Your streak is growing</string>
+    <string name="summary_rate_title">Rate this session</string>
+    <string name="summary_rate_great_route">Great route</string>
+    <string name="summary_rate_friendly_host">Friendly host</string>
+    <string name="summary_rate_good_pace">Good pace</string>
+    <string name="summary_rate_clear_directions">Clear directions</string>
+    <string name="summary_rate_well_organized">Well organized</string>
+    <string name="summary_leave_feedback">Leave feedback</string>
+    <string name="summary_feedback_hint">What did you enjoy, or what should change?</string>
+    <string name="summary_feedback_placeholder">Write your feedback…</string>
+    <string name="summary_submit_feedback">Submit</string>
+    <string name="summary_back_home">Back to home</string>
+    <string name="summary_view_next_session">View next session</string>
+    <string name="summary_mark_complete_label">Completion mark</string>
+
+    <!-- Host / organize -->
+    <string name="host_title">Host a session</string>
+    <string name="host_empty_title">No hosted sessions yet</string>
+    <string name="host_empty_body">Publish your first session and let people join you.</string>
+    <string name="host_empty_cta">Publish a session</string>
+    <string name="host_panel_badge">Host panel</string>
+    <string name="organize_title">Publish a session</string>
+    <string name="organize_lede">Fill in the details so people can find and book your session.</string>
+    <string name="organize_session_title_label">Session title</string>
+    <string name="organize_session_title_placeholder">Example: Morning run on the Corniche</string>
+    <string name="organize_activity_type_label">Activity type</string>
+    <string name="organize_date_label">Date</string>
+    <string name="organize_start_time_label">Start time</string>
+    <string name="organize_end_time_label">End time</string>
+    <string name="organize_meeting_point_label">Meeting point</string>
+    <string name="organize_meeting_point_placeholder">Pick a meeting point on the map</string>
+    <string name="organize_route_label">Route</string>
+    <string name="organize_route_unset_hint">No route set yet. Pick one from the map or list.</string>
+    <string name="organize_route_set_label">Route set</string>
+    <string name="organize_route_select_cta">Choose route</string>
+    <string name="organize_route_change_cta">Change route</string>
+    <string name="organize_route_build_cta">Draw route</string>
+    <string name="organize_seats_label">Seats</string>
+    <string name="organize_seats_hint">How many people can join?</string>
+    <string name="organize_pace_label">Expected pace</string>
+    <string name="organize_level_label">Level</string>
+    <string name="organize_description_label">Session description</string>
+    <string name="organize_description_placeholder">Tell people about this session…</string>
+    <string name="organize_bring_label">What should people bring?</string>
+    <string name="organize_bring_placeholder">Water, helmet, lights…</string>
+    <string name="organize_notes_label">Notes for participants</string>
+    <string name="organize_publish_cta">Publish session</string>
+    <string name="publish_success_title">Your session is live</string>
+    <string name="publish_success_body">Your session %1$s is now available for booking.</string>
+    <string name="publish_view_session_cta">View session</string>
+    <string name="publish_create_another_cta">Publish another</string>
+
+    <!-- Map picker and route picker -->
+    <string name="map_picker_title">Pick a point on the map</string>
+    <string name="map_picker_search_hint">Search a street or place</string>
+    <string name="map_picker_use_current_location">Use my current location</string>
+    <string name="map_picker_confirm_cta">Confirm point</string>
+    <string name="map_picker_cancel_cta">Cancel</string>
+    <string name="map_picker_note_hint">Add a note about this place (optional)</string>
+    <string name="route_picker_title">Choose a route</string>
+    <string name="route_picker_from_map">From map</string>
+    <string name="route_picker_from_list">From list</string>
+    <string name="route_picker_close_cta">Done, I picked it</string>
+    <string name="route_meta_distance_pace">%1$s • pace %2$s</string>
+
+    <!-- Profile and settings -->
+    <string name="profile_title">My account</string>
+    <string name="profile_edit_cta">Edit profile</string>
+    <string name="profile_save_cta">Save changes</string>
+    <string name="profile_member_since">Member since %1$s</string>
+    <string name="profile_sessions_done_label">Sessions completed</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_account">Account</string>
+    <string name="settings_section_preferences">Preferences</string>
+    <string name="settings_section_support">Support</string>
+    <string name="settings_section_legal">Legal</string>
+    <string name="settings_theme_label">Appearance</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_auto">System default</string>
+    <string name="settings_language_label">Language</string>
+    <string name="settings_language_ar">العربية</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_notifications_label">Notifications</string>
+    <string name="settings_notifications_help">Booking alerts, live session updates, and reminders</string>
+    <string name="settings_live_location_label">Share live location</string>
+    <string name="settings_live_location_help">Share your location with the group only during a session</string>
+    <string name="settings_emergency_contact_label">Emergency contact</string>
+    <string name="settings_privacy_label">Privacy</string>
+    <string name="settings_terms_label">Terms and conditions</string>
+    <string name="settings_help_label">Help and support</string>
+    <string name="settings_about_label">About Darb</string>
+    <string name="settings_version_label">Version %1$s</string>
+    <string name="settings_logout_label">Log out</string>
+
+    <!-- Safety card -->
+    <string name="safety_card_title">Safety first</string>
+    <string name="safety_card_body">Share your plan with your emergency contact and keep live location on during the session.</string>
+    <string name="safety_share_location_cta">Turn on live location</string>
+    <string name="safety_emergency_contact_cta">Edit emergency contact</string>
+    <string name="safety_sos_explainer">Use SOS for any injury or unsafe situation.</string>
+
+    <!-- Toasts and short feedback -->
+    <string name="toast_booked">Seat booked</string>
+    <string name="toast_booking_cancelled">Booking cancelled</string>
+    <string name="toast_waitlist_joined">You joined the waitlist</string>
+    <string name="toast_waitlist_left">You left the waitlist</string>
+    <string name="toast_filter_applied">Filters applied — %1$d sessions</string>
+    <string name="toast_route_saved">Route saved</string>
+    <string name="toast_meeting_point_saved">Meeting point saved</string>
+    <string name="toast_report_sent">Report sent. Thanks.</string>
+    <string name="toast_profile_saved">Profile saved</string>
+    <string name="toast_settings_saved">Settings saved</string>
+    <string name="toast_link_copied">Link copied</string>
+    <string name="toast_feedback_sent">Feedback sent</string>
+    <string name="toast_left_early_recorded">Early leave recorded</string>
+    <string name="toast_live_started">Session started</string>
+    <string name="toast_rest_started">Break started</string>
+    <string name="toast_session_resumed">Back to it</string>
+    <string name="toast_sos_sent">Emergency alert sent to the host</string>
+    <string name="toast_logged_out">You are logged out</string>
+    <string name="toast_guest_continue">Browsing as guest</string>
+
+    <!-- Plurals -->
+    <plurals name="sessions_count">
+        <item quantity="zero">No sessions</item>
+        <item quantity="one">1 session</item>
+        <item quantity="other">%1$d sessions</item>
+    </plurals>
+    <plurals name="seats_left">
+        <item quantity="zero">No seats left</item>
+        <item quantity="one">1 seat left</item>
+        <item quantity="other">%1$d seats left</item>
+    </plurals>
+    <plurals name="participants_joined">
+        <item quantity="zero">No participants yet</item>
+        <item quantity="one">1 person joined</item>
+        <item quantity="other">%1$d people joined</item>
+    </plurals>
+    <plurals name="minutes_late">
+        <item quantity="zero">Not late</item>
+        <item quantity="one">1 minute late</item>
+        <item quantity="other">%1$d minutes late</item>
+    </plurals>
+    <plurals name="streak_weeks">
+        <item quantity="zero">No streak yet</item>
+        <item quantity="one">1-week streak</item>
+        <item quantity="other">%1$d-week streak</item>
+    </plurals>
+    <plurals name="results_count">
+        <item quantity="zero">No results</item>
+        <item quantity="one">1 result</item>
+        <item quantity="other">%1$d results</item>
+    </plurals>
+    <plurals name="error_summary_count">
+        <item quantity="zero">No errors</item>
+        <item quantity="one">1 field needs review</item>
+        <item quantity="other">%1$d fields need review</item>
+    </plurals>
+</resources>
