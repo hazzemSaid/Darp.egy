@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Demo/preview content only. Delete this file (and values mirror) for production. -->
+
+    <!-- Demo user -->
+    <string name="content_demo_user_name">Salma Hassan</string>
+    <string name="content_demo_user_initials">SH</string>
+    <string name="content_demo_user_phone">01001234567</string>
+    <string name="content_demo_user_email">salma@example.com</string>
+    <string name="content_demo_user_city">Cairo</string>
+    <string name="content_demo_user_district">Maadi</string>
+    <string name="content_demo_user_joined">Since 2024</string>
+
+    <!-- Demo emergency contact -->
+    <string name="content_emergency_name">Mohamed Hassan</string>
+    <string name="content_emergency_relation">Brother</string>
+    <string name="content_emergency_phone">01112345678</string>
+
+    <!-- Upcoming sessions -->
+    <string name="content_session_01_title">Morning run on the Nile Corniche</string>
+    <string name="content_session_01_host_name">Omar Farouk</string>
+    <string name="content_session_01_host_initials">OF</string>
+    <string name="content_session_01_date_label">Saturday • Jan 12</string>
+    <string name="content_session_01_time_label">7:00 AM</string>
+    <string name="content_session_01_meeting_point">Qasr El Nil Bridge</string>
+    <string name="content_session_01_meeting_subtitle">By the statue, Tahrir side</string>
+    <string name="content_session_01_distance_label">8 km</string>
+    <string name="content_session_01_pace_label">6:30 /km</string>
+    <string name="content_session_01_duration_label">55 minutes</string>
+    <string name="content_session_01_level_label">All levels</string>
+    <string name="content_session_01_tags">Beginner friendly • Riverside</string>
+    <string name="content_session_01_notes">We will start easy for the first two kilometres, then pick up the pace. If you are late, meet us at the Corniche marker just after the bridge.</string>
+    <string name="content_session_01_bring_items">Water • Cap • Comfortable running shoes</string>
+    <string name="content_session_01_image_alt">A group running along the Nile Corniche at sunrise</string>
+
+    <string name="content_session_02_title">Cycling from Maadi to New Cairo</string>
+    <string name="content_session_02_host_name">Nour El Din Samy</string>
+    <string name="content_session_02_host_initials">NS</string>
+    <string name="content_session_02_date_label">Sunday • Jan 13</string>
+    <string name="content_session_02_time_label">6:30 AM</string>
+    <string name="content_session_02_meeting_point">Maadi Club</string>
+    <string name="content_session_02_meeting_subtitle">By the side gate</string>
+    <string name="content_session_02_distance_label">24 km</string>
+    <string name="content_session_02_pace_label">24 km/h</string>
+    <string name="content_session_02_duration_label">75 minutes</string>
+    <string name="content_session_02_level_label">Intermediate</string>
+    <string name="content_session_02_tags">Helmet required • Small group</string>
+    <string name="content_session_02_notes">Mostly wide roads. We will stop once halfway for water and a quick rest.</string>
+    <string name="content_session_02_bring_items">Helmet • Water • Basic puncture kit</string>
+    <string name="content_session_02_image_alt">Cyclists on a wide road early in the morning</string>
+
+    <string name="content_session_03_title">Easy run in Al-Azhar Park</string>
+    <string name="content_session_03_host_name">Mariam Ali</string>
+    <string name="content_session_03_host_initials">MA</string>
+    <string name="content_session_03_date_label">Monday • Jan 14</string>
+    <string name="content_session_03_time_label">5:30 PM</string>
+    <string name="content_session_03_meeting_point">Al-Azhar Park gate</string>
+    <string name="content_session_03_meeting_subtitle">By the blue kiosk</string>
+    <string name="content_session_03_distance_label">5 km</string>
+    <string name="content_session_03_pace_label">7:00 /km</string>
+    <string name="content_session_03_duration_label">40 minutes</string>
+    <string name="content_session_03_level_label">Beginner</string>
+    <string name="content_session_03_tags">Beginner friendly • Loop route</string>
+    <string name="content_session_03_notes">A gentle lap around the park, then a short stretch. Great if you are just starting.</string>
+    <string name="content_session_03_bring_items">Water • Small towel</string>
+    <string name="content_session_03_image_alt">Runners in a green park at sunset</string>
+
+    <string name="content_session_04_title">Ring Road bike loop</string>
+    <string name="content_session_04_host_name">Youssef Karim</string>
+    <string name="content_session_04_host_initials">YK</string>
+    <string name="content_session_04_date_label">Tuesday • Jan 15</string>
+    <string name="content_session_04_time_label">6:00 AM</string>
+    <string name="content_session_04_meeting_point">In front of Citystars</string>
+    <string name="content_session_04_meeting_subtitle">Tayaran Street side</string>
+    <string name="content_session_04_distance_label">30 km</string>
+    <string name="content_session_04_pace_label">28 km/h</string>
+    <string name="content_session_04_duration_label">90 minutes</string>
+    <string name="content_session_04_level_label">Advanced</string>
+    <string name="content_session_04_tags">Fast pace • Helmet required</string>
+    <string name="content_session_04_notes">A faster loop for experienced riders. Please check brakes and tyres before you arrive.</string>
+    <string name="content_session_04_bring_items">Helmet • Water • Spare inner tube</string>
+    <string name="content_session_04_image_alt">Cyclists on a ring road at sunrise</string>
+
+    <string name="content_session_05_title">Evening run in Nasr City</string>
+    <string name="content_session_05_host_name">Hoda Mansour</string>
+    <string name="content_session_05_host_initials">HM</string>
+    <string name="content_session_05_date_label">Wednesday • Jan 16</string>
+    <string name="content_session_05_time_label">7:00 PM</string>
+    <string name="content_session_05_meeting_point">Children’s Park</string>
+    <string name="content_session_05_meeting_subtitle">At the main entrance</string>
+    <string name="content_session_05_distance_label">6 km</string>
+    <string name="content_session_05_pace_label">6:00 /km</string>
+    <string name="content_session_05_duration_label">45 minutes</string>
+    <string name="content_session_05_level_label">Intermediate</string>
+    <string name="content_session_05_tags">Evening • Well-lit streets</string>
+    <string name="content_session_05_notes">A relaxed evening run on lit streets. We will finish with a short group stretch.</string>
+    <string name="content_session_05_bring_items">Water • Reflective band</string>
+    <string name="content_session_05_image_alt">A group running on a lit street in the evening</string>
+
+    <string name="content_session_06_title">Cycling to the Oasis Road</string>
+    <string name="content_session_06_host_name">Karim Sameh</string>
+    <string name="content_session_06_host_initials">KS</string>
+    <string name="content_session_06_date_label">Thursday • Jan 17</string>
+    <string name="content_session_06_time_label">6:00 AM</string>
+    <string name="content_session_06_meeting_point">El Remaya Square</string>
+    <string name="content_session_06_meeting_subtitle">By the petrol station</string>
+    <string name="content_session_06_distance_label">38 km</string>
+    <string name="content_session_06_pace_label">26 km/h</string>
+    <string name="content_session_06_duration_label">110 minutes</string>
+    <string name="content_session_06_level_label">Advanced</string>
+    <string name="content_session_06_tags">Long distance • One stop</string>
+    <string name="content_session_06_notes">A longer distance with one stop halfway. Eat a good breakfast in the morning.</string>
+    <string name="content_session_06_bring_items">Helmet • Extra water • Light snacks</string>
+    <string name="content_session_06_image_alt">Cyclists on a desert road in the morning</string>
+
+    <!-- Past sessions -->
+    <string name="content_session_07_title">Saturday morning run in Zamalek</string>
+    <string name="content_session_07_host_name">Laila Adel</string>
+    <string name="content_session_07_host_initials">LA</string>
+    <string name="content_session_07_date_label">Saturday • Jan 5</string>
+    <string name="content_session_07_time_label">7:00 AM</string>
+    <string name="content_session_07_meeting_point">Cairo Tower</string>
+    <string name="content_session_07_meeting_subtitle">By the side entrance</string>
+    <string name="content_session_07_distance_label">7 km</string>
+    <string name="content_session_07_pace_label">6:45 /km</string>
+    <string name="content_session_07_duration_label">50 minutes</string>
+    <string name="content_session_07_level_label">All levels</string>
+    <string name="content_session_07_tags">Saturday morning • Zamalek</string>
+    <string name="content_session_07_notes">A calm morning loop in Zamalek, then a quick coffee.</string>
+    <string name="content_session_07_bring_items">Water • Cap</string>
+    <string name="content_session_07_image_alt">Runners on a quiet Zamalek street in the morning</string>
+
+    <string name="content_session_08_title">Sunset ride in Katameya</string>
+    <string name="content_session_08_host_name">Hassan Raouf</string>
+    <string name="content_session_08_host_initials">HR</string>
+    <string name="content_session_08_date_label">Friday • Jan 4</string>
+    <string name="content_session_08_time_label">5:00 PM</string>
+    <string name="content_session_08_meeting_point">Point 90</string>
+    <string name="content_session_08_meeting_subtitle">In the parking area</string>
+    <string name="content_session_08_distance_label">18 km</string>
+    <string name="content_session_08_pace_label">22 km/h</string>
+    <string name="content_session_08_duration_label">60 minutes</string>
+    <string name="content_session_08_level_label">Intermediate</string>
+    <string name="content_session_08_tags">Sunset • Lights required</string>
+    <string name="content_session_08_notes">A sunset ride with good lights for the way back.</string>
+    <string name="content_session_08_bring_items">Helmet • Front and rear lights</string>
+    <string name="content_session_08_image_alt">Cyclists on an open road at sunset</string>
+
+    <string name="content_session_09_title">Easy night run in Hadaeq El Qobbah</string>
+    <string name="content_session_09_host_name">Nadia Fouad</string>
+    <string name="content_session_09_host_initials">NF</string>
+    <string name="content_session_09_date_label">Thursday • Jan 3</string>
+    <string name="content_session_09_time_label">8:00 PM</string>
+    <string name="content_session_09_meeting_point">Hadaeq El Qobbah Square</string>
+    <string name="content_session_09_meeting_subtitle">By the big traffic light</string>
+    <string name="content_session_09_distance_label">5 km</string>
+    <string name="content_session_09_pace_label">7:30 /km</string>
+    <string name="content_session_09_duration_label">40 minutes</string>
+    <string name="content_session_09_level_label">Beginner</string>
+    <string name="content_session_09_tags">Night • Easy pace</string>
+    <string name="content_session_09_notes">An easy night run that suits anyone just getting started.</string>
+    <string name="content_session_09_bring_items">Water • Light-coloured clothes</string>
+    <string name="content_session_09_image_alt">Runners on a lit road in the evening</string>
+
+    <!-- Demo participants -->
+    <string name="content_participant_01_name">Ahmed Samir</string>
+    <string name="content_participant_01_initials">AS</string>
+    <string name="content_participant_02_name">Dina Mahmoud</string>
+    <string name="content_participant_02_initials">DM</string>
+    <string name="content_participant_03_name">Karim Walid</string>
+    <string name="content_participant_03_initials">KW</string>
+    <string name="content_participant_04_name">Sara Nabil</string>
+    <string name="content_participant_04_initials">SN</string>
+    <string name="content_participant_05_name">Mohamed Tarek</string>
+    <string name="content_participant_05_initials">MT</string>
+    <string name="content_participant_06_name">Farida Emad</string>
+    <string name="content_participant_06_initials">FE</string>
+
+    <!-- Demo routes -->
+    <string name="content_route_01_name">Nile Corniche — open route</string>
+    <string name="content_route_01_note">A wide riverside route with a morning breeze.</string>
+    <string name="content_route_02_name">Maadi to New Cairo</string>
+    <string name="content_route_02_note">Main road with one stop halfway.</string>
+    <string name="content_route_03_name">Al-Azhar Park loop</string>
+    <string name="content_route_03_note">An easy loop that suits beginners.</string>
+
+    <!-- Demo publish defaults -->
+    <string name="content_publish_default_title">Session of the week</string>
+    <string name="content_publish_default_notes">A friendly session for everyone. Arrive a little early and let’s move together.</string>
+    <string name="content_map_label_nile">Nile</string>
+    <string name="content_map_label_zamalek">Zamalek</string>
+    <string name="content_map_label_maadi">Maadi</string>
+    <string name="content_map_label_haram">Giza</string>
+    <string name="content_map_label_nasr">Nasr City</string>
+</resources>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Darb shape tokens (docs/design-system.md §2.4). -->
+    <dimen name="darb_corner_control">16dp</dimen>
+    <dimen name="darb_corner_button">18dp</dimen>
+    <dimen name="darb_corner_option">20dp</dimen>
+    <dimen name="darb_corner_card">24dp</dimen>
+    <dimen name="darb_corner_feature">28dp</dimen>
+    <dimen name="darb_corner_sheet">28dp</dimen>
+    <dimen name="darb_corner_day_hero">30dp</dimen>
+    <dimen name="darb_corner_chip">999dp</dimen>
+    <dimen name="darb_corner_logo">11dp</dimen>
+    <dimen name="darb_corner_stepper_button">14dp</dimen>
+    <dimen name="darb_border_width">1.5dp</dimen>
+    <dimen name="darb_focus_ring_width">3dp</dimen>
+    <dimen name="darb_focus_ring_offset">2dp</dimen>
+
+    <!-- Touch targets and controls. -->
+    <dimen name="darb_touch_min">44dp</dimen>
+    <dimen name="darb_control_height">54dp</dimen>
+    <dimen name="darb_button_height">58dp</dimen>
+    <dimen name="darb_button_height_ghost">56dp</dimen>
+    <dimen name="darb_pill_button_height">44dp</dimen>
+    <dimen name="darb_chip_min_height">46dp</dimen>
+    <dimen name="darb_chip_min_height_dense">42dp</dimen>
+    <dimen name="darb_option_card_min_height">64dp</dimen>
+    <dimen name="darb_segmented_height">48dp</dimen>
+    <dimen name="darb_segmented_height_compact">38dp</dimen>
+    <dimen name="darb_otp_height">64dp</dimen>
+    <dimen name="darb_hold_sos_height">62dp</dimen>
+    <dimen name="darb_route_box_min_height">82dp</dimen>
+    <dimen name="darb_people_strip_item_size">62dp</dimen>
+    <dimen name="darb_stepper_dot_size">32dp</dimen>
+    <dimen name="darb_switch_width">56dp</dimen>
+    <dimen name="darb_switch_height">34dp</dimen>
+    <dimen name="darb_switch_thumb_size">26dp</dimen>
+    <dimen name="darb_stepper_button_size">48dp</dimen>
+    <dimen name="darb_avatar_stack_overlap">-10dp</dimen>
+
+    <!-- Layout rhythm. -->
+    <dimen name="darb_screen_padding_start">20dp</dimen>
+    <dimen name="darb_screen_padding_end">20dp</dimen>
+    <dimen name="darb_screen_padding_top">10dp</dimen>
+    <dimen name="darb_screen_padding_bottom">44dp</dimen>
+    <dimen name="darb_screen_padding_bottom_nav">128dp</dimen>
+    <dimen name="darb_card_padding">20dp</dimen>
+    <dimen name="darb_card_padding_compact">16dp</dimen>
+    <dimen name="darb_section_gap">16dp</dimen>
+    <dimen name="darb_section_gap_min">14dp</dimen>
+    <dimen name="darb_section_gap_max">18dp</dimen>
+
+    <!-- Spacing scale (docs/design-system.md §2.3). -->
+    <dimen name="darb_space_0">0dp</dimen>
+    <dimen name="darb_space_2">2dp</dimen>
+    <dimen name="darb_space_3">3dp</dimen>
+    <dimen name="darb_space_4">4dp</dimen>
+    <dimen name="darb_space_5">5dp</dimen>
+    <dimen name="darb_space_6">6dp</dimen>
+    <dimen name="darb_space_8">8dp</dimen>
+    <dimen name="darb_space_9">9dp</dimen>
+    <dimen name="darb_space_10">10dp</dimen>
+    <dimen name="darb_space_12">12dp</dimen>
+    <dimen name="darb_space_14">14dp</dimen>
+    <dimen name="darb_space_16">16dp</dimen>
+    <dimen name="darb_space_18">18dp</dimen>
+    <dimen name="darb_space_20">20dp</dimen>
+    <dimen name="darb_space_22">22dp</dimen>
+    <dimen name="darb_space_24">24dp</dimen>
+    <dimen name="darb_space_26">26dp</dimen>
+    <dimen name="darb_space_28">28dp</dimen>
+    <dimen name="darb_space_30">30dp</dimen>
+    <dimen name="darb_space_32">32dp</dimen>
+    <dimen name="darb_space_36">36dp</dimen>
+    <dimen name="darb_space_44">44dp</dimen>
+    <dimen name="darb_space_48">48dp</dimen>
+
+    <!-- Brand / chrome sizes. -->
+    <dimen name="darb_logo_size">34dp</dimen>
+    <dimen name="darb_topbar_min_height">48dp</dimen>
+    <dimen name="darb_topbar_gap">12dp</dimen>
+    <dimen name="darb_nav_icon_pill_width">58dp</dimen>
+    <dimen name="darb_nav_icon_pill_height">31dp</dimen>
+    <dimen name="darb_nav_badge_height">20dp</dimen>
+    <dimen name="darb_sheet_handle_width">44dp</dimen>
+    <dimen name="darb_sheet_handle_height">5dp</dimen>
+    <dimen name="darb_avatar_size_sm">32dp</dimen>
+    <dimen name="darb_avatar_size">34dp</dimen>
+    <dimen name="darb_avatar_size_lg">44dp</dimen>
+    <dimen name="darb_summary_mark_size">84dp</dimen>
+    <dimen name="darb_spinner_size">20dp</dimen>
+    <dimen name="darb_progress_height">8dp</dimen>
+    <dimen name="darb_check_circle_size">28dp</dimen>
+    <dimen name="darb_phone_prefix_min_width">68dp</dimen>
+    <dimen name="darb_route_thumb_width">88dp</dimen>
+    <dimen name="darb_route_thumb_height">66dp</dimen>
+
+    <!-- Onboarding (prototype .ob-* sizes). -->
+    <dimen name="darb_onboarding_dot_size">8dp</dimen>
+    <dimen name="darb_onboarding_dot_active_width">26dp</dimen>
+    <dimen name="darb_onboarding_dot_touch">36dp</dimen>
+    <dimen name="darb_onboarding_feat_chip_height">34dp</dimen>
+    <dimen name="darb_onboarding_hero_fade_height">72dp</dimen>
+    <dimen name="darb_onboarding_route_width">300dp</dimen>
+    <dimen name="darb_onboarding_route_height">56dp</dimen>
+    <dimen name="darb_onboarding_logo_size">168dp</dimen>
+    <dimen name="darb_onboarding_kicker_dot_size">8dp</dimen>
+</resources>

@@ -1,9 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+    <!--
+      Darb theme (light).
+      Token values come from docs/design-system.md §2.1. Keep the light and
+      dark themes structurally identical except for the system-bar icon flags:
+      all Darb colors are configuration-aware tokens already.
+    -->
     <style name="Base.Theme.Darp" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="android:fontFamily">@font/cairo</item>
+        <item name="fontFamily">@font/cairo</item>
+
+        <item name="android:windowBackground">@color/darb_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+
+        <!-- Material 3 color mapping. -->
+        <item name="colorPrimary">@color/darb_lime</item>
+        <item name="colorOnPrimary">@color/darb_accent_ink</item>
+        <item name="colorPrimaryContainer">@color/darb_lime_soft</item>
+        <item name="colorOnPrimaryContainer">@color/darb_ink</item>
+        <item name="colorSecondary">@color/darb_inverse_bg</item>
+        <item name="colorOnSecondary">@color/darb_inverse_fg</item>
+        <item name="colorSecondaryContainer">@color/darb_field_alt</item>
+        <item name="colorOnSecondaryContainer">@color/darb_ink</item>
+        <item name="colorTertiary">@color/darb_accent_strong</item>
+        <item name="colorOnTertiary">@color/darb_on_ink</item>
+        <item name="colorTertiaryContainer">@color/darb_lime_soft</item>
+        <item name="colorOnTertiaryContainer">@color/darb_ink</item>
+        <item name="colorError">@color/darb_error</item>
+        <item name="colorOnError">@color/darb_on_ink</item>
+        <item name="colorErrorContainer">@color/darb_err_soft</item>
+        <item name="colorOnErrorContainer">@color/darb_sos_fg</item>
+
+        <item name="colorSurface">@color/darb_surface</item>
+        <item name="colorOnSurface">@color/darb_ink</item>
+        <item name="colorSurfaceVariant">@color/darb_field_alt</item>
+        <item name="colorOnSurfaceVariant">@color/darb_muted</item>
+        <item name="colorSurfaceInverse">@color/darb_inverse_bg</item>
+        <item name="colorOnSurfaceInverse">@color/darb_inverse_fg</item>
+        <item name="colorOutline">@color/darb_border</item>
+        <item name="colorOutlineVariant">@color/darb_border</item>
+        <item name="colorSurfaceContainerLowest">@color/darb_surface</item>
+        <item name="colorSurfaceContainerLow">@color/darb_field</item>
+        <item name="colorSurfaceContainer">@color/darb_field_alt</item>
+        <item name="colorSurfaceContainerHigh">@color/darb_tag_muted_bg</item>
+        <item name="colorSurfaceContainerHighest">@color/darb_track</item>
     </style>
 
     <style name="Theme.Darp" parent="Base.Theme.Darp" />
+
+    <!-- Text appearances. Direct static Cairo files are used so 800/900 weights
+         resolve on API 24/25 too (font-weight in a family needs API 26+).
+         Line spacing uses lineSpacingMultiplier (API 16+) instead of the
+         API 28+ lineHeight attribute, with the ratios from the design system. -->
+    <style name="TextAppearance.Darb.TitleXL" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">@font/cairo_black</item>
+        <item name="android:textSize">34sp</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+        <item name="android:textColor">@color/darb_ink</item>
+    </style>
+    <style name="TextAppearance.Darb.TitleLG" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">@font/cairo_black</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:lineSpacingMultiplier">1.35</item>
+        <item name="android:textColor">@color/darb_ink</item>
+    </style>
+    <style name="TextAppearance.Darb.TitleMD" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/cairo_extrabold</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+        <item name="android:textColor">@color/darb_ink</item>
+    </style>
+    <style name="TextAppearance.Darb.Brand" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/cairo_black</item>
+        <item name="android:textSize">23sp</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+        <item name="android:textColor">@color/darb_ink</item>
+    </style>
+    <style name="TextAppearance.Darb.TopBarTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/cairo_black</item>
+        <item name="android:textSize">21sp</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+        <item name="android:textColor">@color/darb_ink</item>
+    </style>
+    <style name="TextAppearance.Darb.Lede" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/cairo_semibold</item>
+        <item name="android:textSize">16.5sp</item>
+        <item name="android:lineSpacingMultiplier">1.75</item>
+        <item name="android:textColor">@color/darb_muted</item>
+    </style>
+    <style name="TextAppearance.Darb.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/cairo_bold</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:lineSpacingMultiplier">1.6</item>
+        <item name="android:textColor">@color/darb_ink</item>
+    </style>
+    <style name="TextAppearance.Darb.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/cairo_bold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingMultiplier">1.55</item>
+        <item name="android:textColor">@color/darb_ink</item>
+    </style>
+    <style name="TextAppearance.Darb.Small" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/cairo_semibold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingMultiplier">1.65</item>
+        <item name="android:textColor">@color/darb_muted</item>
+    </style>
+    <style name="TextAppearance.Darb.Kicker" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/cairo_extrabold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingMultiplier">1.5</item>
+        <item name="android:textColor">@color/darb_muted</item>
+    </style>
+    <!-- Onboarding type scale (prototype .ob-title / .ob-lede / .ob-kicker). -->
+    <style name="TextAppearance.Darb.OnboardingTitle" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">@font/cairo_black</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:lineSpacingMultiplier">1.25</item>
+        <item name="android:textColor">@color/darb_ink</item>
+    </style>
+    <style name="TextAppearance.Darb.OnboardingLede" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/cairo_semibold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingMultiplier">1.65</item>
+        <item name="android:textColor">@color/darb_muted</item>
+    </style>
+    <style name="TextAppearance.Darb.OnboardingKicker" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/cairo_extrabold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:lineSpacingMultiplier">1.5</item>
+        <item name="android:textColor">@color/darb_accent_strong</item>
+    </style>
+    <style name="TextAppearance.Darb.FeatureChip" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/cairo_extrabold</item>
+        <item name="android:textSize">12.5sp</item>
+        <item name="android:lineSpacingMultiplier">1.0</item>
+        <item name="android:textColor">@color/darb_ink</item>
+    </style>
+    <style name="TextAppearance.Darb.Hint" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/cairo_semibold</item>
+        <item name="android:textSize">13.5sp</item>
+        <item name="android:lineSpacingMultiplier">1.65</item>
+        <item name="android:textColor">@color/darb_muted</item>
+    </style>
+    <style name="TextAppearance.Darb.Error" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/cairo_extrabold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingMultiplier">1.6</item>
+        <item name="android:textColor">@color/darb_error</item>
+    </style>
+    <style name="TextAppearance.Darb.ButtonPrimary" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/cairo_black</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:lineSpacingMultiplier">1.0</item>
+        <item name="android:textColor">@color/darb_accent_ink</item>
+    </style>
+    <style name="TextAppearance.Darb.ButtonDark" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/cairo_black</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:lineSpacingMultiplier">1.0</item>
+        <item name="android:textColor">@color/darb_lime</item>
+    </style>
+    <style name="TextAppearance.Darb.ButtonGhost" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/cairo_extrabold</item>
+        <item name="android:textSize">16.5sp</item>
+        <item name="android:lineSpacingMultiplier">1.0</item>
+        <item name="android:textColor">@color/darb_ink</item>
+    </style>
+    <style name="TextAppearance.Darb.Chip" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/cairo_extrabold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingMultiplier">1.0</item>
+        <item name="android:textColor">@color/darb_ink</item>
+    </style>
+    <style name="TextAppearance.Darb.FieldLabel" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:fontFamily">@font/cairo_extrabold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+        <item name="android:textColor">@color/darb_ink</item>
+    </style>
+    <style name="TextAppearance.Darb.Input" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/cairo_bold</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+        <item name="android:textColor">@color/darb_ink</item>
+    </style>
+    <style name="TextAppearance.Darb.InputPlaceholder" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/cairo_semibold</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+        <item name="android:textColor">@color/darb_placeholder</item>
+    </style>
+    <style name="TextAppearance.Darb.NavLabel" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/cairo_extrabold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:lineSpacingMultiplier">1.0</item>
+        <item name="android:textColor">@color/darb_muted</item>
+    </style>
+    <style name="TextAppearance.Darb.NavLabelActive" parent="TextAppearance.Darb.NavLabel">
+        <item name="android:textColor">@color/darb_ink</item>
+    </style>
+
+    <!-- Button styles (docs/design-system.md 4.3). -->
+    <style name="Widget.Darb.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/darb_button_height</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">@dimen/darb_space_20</item>
+        <item name="android:paddingEnd">@dimen/darb_space_20</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textAppearance">@style/TextAppearance.Darb.ButtonPrimary</item>
+        <item name="android:textColor">@color/darb_accent_ink</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="backgroundTint">@color/darb_lime</item>
+        <item name="cornerRadius">@dimen/darb_corner_button</item>
+    </style>
+
+    <style name="Widget.Darb.Button.Pill" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/darb_pill_button_height</item>
+        <item name="android:minWidth">@dimen/darb_pill_button_height</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">@dimen/darb_space_16</item>
+        <item name="android:paddingEnd">@dimen/darb_space_16</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textAppearance">@style/TextAppearance.Darb.Chip</item>
+        <item name="android:textColor">@color/darb_ink</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="backgroundTint">@color/darb_surface</item>
+        <item name="strokeColor">@color/darb_border</item>
+        <item name="strokeWidth">@dimen/darb_border_width</item>
+        <item name="cornerRadius">@dimen/darb_corner_chip</item>
+    </style>
 </resources>

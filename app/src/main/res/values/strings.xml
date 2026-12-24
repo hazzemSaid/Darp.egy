@@ -1,3 +1,630 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">darp</string>
+    <!-- Darb UI copy. Default locale is Arabic; English mirror lives in values-en. -->
+
+    <string name="app_name">درب</string>
+    <string name="brand_name">درب</string>
+    <string name="brand_tagline">اجري واركب مع الناس اللي بتحب الحركة</string>
+
+    <!-- Common actions and states -->
+    <string name="common_back">رجوع</string>
+    <string name="common_cancel">إلغاء</string>
+    <string name="common_close">إغلاق</string>
+    <string name="common_confirm">تأكيد</string>
+    <string name="common_continue">متابعة</string>
+    <string name="common_save">حفظ</string>
+    <string name="common_done">تم</string>
+    <string name="common_retry">حاول مرة أخرى</string>
+    <string name="common_skip">تخطي</string>
+    <string name="common_ok">حسناً</string>
+    <string name="common_yes">نعم</string>
+    <string name="common_no">لا</string>
+    <string name="common_edit">تعديل</string>
+    <string name="common_delete">حذف</string>
+    <string name="common_remove">إزالة</string>
+    <string name="common_add">إضافة</string>
+    <string name="common_change">تغيير</string>
+    <string name="common_search">بحث</string>
+    <string name="common_see_all">عرض الكل</string>
+    <string name="common_view_all">عرض الكل</string>
+    <string name="common_load_more">عرض المزيد</string>
+    <string name="common_loading">جاري التحميل…</string>
+    <string name="common_saving">جاري الحفظ…</string>
+    <string name="common_submitting">جاري الإرسال…</string>
+    <string name="common_please_wait">استنى لحظة…</string>
+    <string name="common_error_generic">حصلت مشكلة. حاول مرة تانية.</string>
+    <string name="common_offline_title">مفيش اتصال دلوقتي</string>
+    <string name="common_offline_body">مش هنقدر نحمل البيانات الجديدة. اتصل بالإنترنت وحاول تاني.</string>
+    <string name="common_try_again">حاول مرة تانية</string>
+    <string name="common_all">الكل</string>
+    <string name="common_none">لا شيء</string>
+    <string name="common_optional">اختياري</string>
+    <string name="common_required">مطلوب</string>
+
+    <!-- Accessibility / content descriptions -->
+    <string name="cd_back">رجوع</string>
+    <string name="cd_close">إغلاق</string>
+    <string name="cd_more_options">خيارات إضافية</string>
+    <string name="cd_notifications">الإشعارات</string>
+    <string name="cd_search_sessions">ابحث عن جلسات</string>
+    <string name="cd_filter">الفلاتر</string>
+    <string name="cd_view_list">عرض القائمة</string>
+    <string name="cd_view_map">عرض الخريطة</string>
+    <string name="cd_add_seat">زوّد عدد المقاعد</string>
+    <string name="cd_remove_seat">قلل عدد المقاعد</string>
+    <string name="cd_show_password">إظهار كلمة المرور</string>
+    <string name="cd_hide_password">إخفاء كلمة المرور</string>
+    <string name="cd_remove_chip">إزالة %1$s</string>
+    <string name="cd_avatar_for">الصورة الرمزية لـ %1$s</string>
+    <string name="cd_session_image">صورة جلسة %1$s</string>
+    <string name="cd_participant_avatar">الصورة الرمزية لـ %1$s</string>
+    <string name="cd_route_map_thumbnail">خريطة مصغرة للمسار</string>
+    <string name="cd_live_location">موقعك المباشر على الخريطة</string>
+    <string name="cd_map_pin">دبوس على الخريطة</string>
+    <string name="cd_check_circle">تم الاختيار</string>
+    <string name="cd_selected">مختار</string>
+    <string name="cd_not_selected">غير مختار</string>
+    <string name="cd_progress_1_of_2">الخطوة %1$d من %2$d</string>
+    <string name="cd_mascot_runner">شخصية عدّاء لابسة رقم سباق ١</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_my_sessions">جلساتي</string>
+    <string name="nav_host">استضف</string>
+    <string name="nav_account">حسابي</string>
+
+    <!-- Onboarding (copy from the enhanced prototype's 3-screen welcome flow) -->
+    <string name="onboarding_skip">تخطّي</string>
+    <string name="onboarding_next">التالي</string>
+    <string name="onboarding_start">يلا نبدأ</string>
+    <string name="onboarding_browse_nearby">شوف السيشنز القريبة</string>
+    <string name="onboarding_signin_link">عندك حساب؟ سجّل دخول</string>
+    <string name="onboarding_screen_of">الشاشة %1$d من %2$d</string>
+    <string name="onboarding_slide_1_kicker">مرحبا بيك في درب</string>
+    <string name="onboarding_slide_1_title">انطلق مع مجموعة قريبة منك</string>
+    <string name="onboarding_slide_1_body">سيشنات جري وعجل في منطقتك. تنزل لوحدك، تلاقي مجموعة، ومحدش بيتساب ورا.</string>
+    <string name="onboarding_slide_1_feat_1">جري وعجل</string>
+    <string name="onboarding_slide_1_feat_2">كل المستويات</string>
+    <string name="onboarding_slide_1_feat_3">مجانًا</string>
+    <string name="onboarding_slide_1_image_cd">تلات صاحبات بيبتسموا سوا</string>
+    <string name="onboarding_slide_2_kicker">وقفات حلوة على الطريق</string>
+    <string name="onboarding_slide_2_title">نقف.. نتصوّر.. ونكمّل</string>
+    <string name="onboarding_slide_2_body">السيشن في درب مش جري وبس: بنبدأ بصورة جماعية عند نقطة الانطلاق، نرتاح في النص بنشرب حاجة على رواقة، ونكمّل لحد آخر الطريق بأجواء حلوة. وقفات صغيرة.. طاقة كبيرة.</string>
+    <string name="onboarding_slide_2_feat_1">صورة جماعية</string>
+    <string name="onboarding_slide_2_feat_2">قهوة في النص</string>
+    <string name="onboarding_slide_2_feat_3">أجواء لحد الآخر</string>
+    <string name="onboarding_slide_2_image_cd">خريطة كورنيش إسكندرية عليها علامات صورة وقهوة ونجمة على الطريق</string>
+    <string name="onboarding_slide_3_kicker">أمانك أولوية</string>
+    <string name="onboarding_slide_3_title">محدش بيتساب ورا</string>
+    <string name="onboarding_slide_3_body">بنبدأ سوا، وبنقف سوا، وبنخلّص سوا — المنظّم بيعرف مين وصل ومين متأخر، وزرار الطوارئ والمساعدة دايمًا في إيدك.</string>
+    <string name="onboarding_slide_3_feat_1">تسجيل حضور</string>
+    <string name="onboarding_slide_3_feat_2">تتبّع مباشر</string>
+    <string name="onboarding_slide_3_feat_3">زر طوارئ</string>
+    <string name="onboarding_slide_3_image_cd">شعار درب في النص بيتحرك وبيحتفل بوصولك</string>
+
+    <!-- Auth -->
+    <string name="auth_welcome_title">أهلاً بيك في درب</string>
+    <string name="auth_welcome_lede">سجل دخولك عشان تحجز مكانك في الجلسات وتتابع جلساتك.</string>
+    <string name="auth_login_title">تسجيل الدخول</string>
+    <string name="auth_login_lede">أهلاً بعودتك. املا البيانات عشان تكمل.</string>
+    <string name="auth_signup_title">إنشاء حساب</string>
+    <string name="auth_signup_lede">هنحتاج شوية بيانات بسيطة عشان نجهز حسابك.</string>
+    <string name="auth_or">أو</string>
+    <string name="auth_continue_as_guest">المتابعة كضيف</string>
+    <string name="auth_guest_hint_title">تقدر تتصفح كضيف</string>
+    <string name="auth_guest_hint_body">تصفح الجلسات والخريطة من غير حساب. هتحتاج تسجل دخولك عشان تحجز أو تستضيف جلسة.</string>
+    <string name="auth_guest_hint_dismiss">فهمت</string>
+    <string name="auth_phone_label">رقم الموبايل</string>
+    <string name="auth_phone_hint">رقم الموبايل</string>
+    <string name="auth_phone_placeholder">اكتب رقم الموبايل</string>
+    <string name="auth_phone_prefix">+20</string>
+    <string name="auth_password_label">كلمة المرور</string>
+    <string name="auth_password_hint">كلمة المرور</string>
+    <string name="auth_password_placeholder">اكتب كلمة المرور</string>
+    <string name="auth_forgot_password">نسيت كلمة المرور؟</string>
+    <string name="auth_login_cta">تسجيل الدخول</string>
+    <string name="auth_signup_cta">إنشاء الحساب</string>
+    <string name="auth_no_account">لسه معندكش حساب؟</string>
+    <string name="auth_have_account">عندك حساب بالفعل؟</string>
+    <string name="auth_create_account_link">إنشاء حساب</string>
+    <string name="auth_login_link">تسجيل الدخول</string>
+    <string name="auth_terms_before">بالتسجيل، إنت موافق على </string>
+    <string name="auth_terms_link">الشروط</string>
+    <string name="auth_terms_middle"> و</string>
+    <string name="auth_privacy_link">سياسة الخصوصية</string>
+    <string name="auth_terms_after"> الخاصة بدرب.</string>
+    <string name="auth_logout">تسجيل الخروج</string>
+    <string name="auth_logout_confirm_title">تخرج من حسابك؟</string>
+    <string name="auth_logout_confirm_body">هتحتاج تسجل دخولك تاني عشان تحجز أو تستضيف جلسة.</string>
+    <string name="auth_logout_confirm_cta">تسجيل الخروج</string>
+
+    <!-- Validation -->
+    <string name="validation_field_required">الحقل ده مطلوب.</string>
+    <string name="validation_name_too_short">اكتب الاسم كاملاً.</string>
+    <string name="validation_phone_invalid">اكتب رقم موبايل صحيح.</string>
+    <string name="validation_email_invalid">اكتب بريد إلكتروني صحيح.</string>
+    <string name="validation_password_required">اكتب كلمة المرور.</string>
+    <string name="validation_password_too_short">كلمة المرور قصيرة. اكتب ٨ أحرف على الأقل.</string>
+    <string name="validation_password_needs_letter">لازم كلمة المرور تحتوي على حرف واحد على الأقل.</string>
+    <string name="validation_password_needs_number">لازم كلمة المرور تحتوي على رقم واحد على الأقل.</string>
+    <string name="validation_password_mismatch">كلمتا المرور مش متطابقتين.</string>
+    <string name="validation_confirm_password_label">تأكيد كلمة المرور</string>
+    <string name="validation_confirm_password_placeholder">اكتب كلمة المرور مرة تانية</string>
+    <string name="pw_rule_length">٨ أحرف على الأقل</string>
+    <string name="pw_rule_letter">حرف واحد على الأقل</string>
+    <string name="pw_rule_number">رقم واحد على الأقل</string>
+    <string name="pw_rule_match">تأكيد كلمة المرور يطابق كلمة المرور</string>
+    <string name="validation_date_required">اختار التاريخ.</string>
+    <string name="validation_time_required">اختار الوقت.</string>
+    <string name="validation_meeting_point_required">اختار نقطة التجمع.</string>
+    <string name="validation_route_required">اختار مساراً أو أنشئه.</string>
+    <string name="validation_title_required">اكتب عنواناً للجلسة.</string>
+    <string name="validation_seats_invalid">اختار عدد مقاعد صحيح.</string>
+
+    <!-- Error summary (see plurals below for the count line) -->
+    <string name="error_summary_title">راجع الحقول دي:</string>
+    <string name="error_summary_go_to_field">روح لحقل %1$s</string>
+
+    <!-- OTP and verification -->
+    <string name="otp_title">أكد رقمك</string>
+    <string name="otp_lede">بعتنالك كود من ٤ أرقام على %1$s. اكتبه زي ما هو.</string>
+    <string name="otp_code_label">كود التحقق</string>
+    <string name="otp_digit_label">الرقم %1$d من %2$d</string>
+    <string name="otp_resend">إعادة إرسال الكود</string>
+    <string name="otp_resend_in">إعادة الإرسال بعد %1$d ثانية</string>
+    <string name="otp_verify_cta">تأكيد الكود</string>
+    <string name="otp_change_number">تغيير الرقم</string>
+    <string name="otp_error_incomplete">اكتب الكود كاملاً.</string>
+    <string name="otp_error_invalid">الكود مش صحيح. جرّب تاني.</string>
+    <string name="otp_error_expired">الكود انتهت صلاحيته. اطلب كود جديد.</string>
+    <string name="otp_success_title">تم تأكيد رقمك</string>
+    <string name="otp_success_body">تمام، كمل إعداد حسابك.</string>
+    <string name="verify_success_title">تمام! تم التحقق</string>
+    <string name="verify_success_body">رقمك اتأكد بنجاح. يلا نكمّل إعداد حسابك.</string>
+    <string name="verify_success_cta">كمّل الحساب</string>
+    <string name="verify_success_check_label">علامة نجاح</string>
+
+    <!-- Auth gate / pending actions -->
+    <string name="auth_gate_title">سجل دخولك الأول</string>
+    <string name="auth_gate_body">محتاجين تسجل دخولك عشان نكمل الإجراء ده. هنرجعك لنفس المكان بعد الدخول.</string>
+    <string name="auth_gate_pending_booking">عشان تحجز جلسة %1$s</string>
+    <string name="auth_gate_pending_details">عشان تشوف تفاصيل الجلسة</string>
+    <string name="auth_gate_pending_publish">عشان تنشر جلستك</string>
+    <string name="auth_gate_pending_live">عشان تبدأ البث المباشر</string>
+    <string name="auth_gate_cta">تسجيل الدخول</string>
+    <string name="auth_gate_create_account">إنشاء حساب جديد</string>
+
+    <!-- Profile setup -->
+    <string name="profile_setup_title">أهلاً بيك في درب</string>
+    <string name="profile_setup_lede">كمّل بياناتك عشان نعرضلك جلسات مناسبة لمستواك ومنطقتك.</string>
+    <string name="profile_setup_step_of">الخطوة %1$d من %2$d</string>
+    <string name="profile_setup_step_basic">بياناتك الأساسية</string>
+    <string name="profile_setup_step_activity">مستوى نشاطك</string>
+    <string name="profile_setup_step_safety">جهة طوارئ</string>
+    <string name="profile_setup_step_review">راجع حسابك</string>
+    <string name="profile_setup_cta_continue">متابعة</string>
+    <string name="profile_setup_cta_finish">إنهاء الإعداد</string>
+    <string name="profile_setup_skip">ممكن تكمل بعدين</string>
+    <string name="profile_first_name_label">الاسم الأول</string>
+    <string name="profile_last_name_label">اسم العيلة</string>
+    <string name="profile_full_name_label">الاسم بالكامل</string>
+    <string name="profile_full_name_placeholder">اكتب اسمك</string>
+    <string name="profile_gender_label">النوع</string>
+    <string name="profile_gender_female">أنثى</string>
+    <string name="profile_gender_male">ذكر</string>
+    <string name="profile_gender_prefer_not_to_say">أفضل عدم ذكر</string>
+    <string name="profile_birth_year_label">سنة الميلاد</string>
+    <string name="profile_city_label">المدينة</string>
+    <string name="profile_district_label">الحي أو المنطقة</string>
+    <string name="profile_height_label">الطول (سم)</string>
+    <string name="profile_weight_label">الوزن (كجم)</string>
+    <string name="profile_activity_goal_label">هدفك إيه؟</string>
+    <string name="profile_activity_goal_hint">ده هيساعدنا نقترح عليك جلسات مناسبة.</string>
+    <string name="profile_level_beginner">مبتدئ</string>
+    <string name="profile_level_intermediate">متوسط</string>
+    <string name="profile_level_advanced">متقدم</string>
+    <string name="profile_preferred_activity_label">النشاط المفضل</string>
+    <string name="profile_preferred_pace_label">الإيقاع المفضل</string>
+    <string name="profile_emergency_name_label">اسم جهة الطوارئ</string>
+    <string name="profile_emergency_relation_label">العلاقة</string>
+    <string name="profile_emergency_phone_label">رقم جهة الطوارئ</string>
+    <string name="profile_emergency_hint">هنستخدم الرقم ده بس في حالات الطوارئ أثناء الجلسات.</string>
+    <string name="profile_photo_add">أضف صورة</string>
+    <string name="profile_photo_change">غيّر الصورة</string>
+    <string name="profile_photo_remove">احذف الصورة</string>
+    <string name="profile_photo_hint">الصورة بتظهر للمجموعة اللي الجلسة معاها.</string>
+
+    <!-- Home, search, filters, list/map -->
+    <string name="home_title">اكتشف جلسات قريبة منك</string>
+    <string name="home_subtitle">جري وركوب دراجات مع مجموعات في منطقتك.</string>
+    <string name="home_search_hint">ابحث بالعنوان أو المنظم أو المكان</string>
+    <string name="home_filters_button">الفلاتر</string>
+    <string name="home_view_list">قائمة</string>
+    <string name="home_view_map">خريطة</string>
+    <string name="home_results_live_region">قائمة الجلسات اتحدّثت</string>
+    <string name="home_empty_title">لسه مفيش جلسات مطابقة</string>
+    <string name="home_empty_body">جرّب تغيّر الفلاتر أو وسّع نطاق البحث.</string>
+    <string name="home_empty_cta">امسح الفلاتر</string>
+    <string name="home_offline_title">مش قادرين نحمل الجلسات</string>
+    <string name="home_offline_body">اتصل بالإنترنت وحاول تاني.</string>
+    <string name="home_joined_count_label">انضم %1$d</string>
+    <string name="home_featured_badge">مميزة</string>
+    <string name="home_live_badge">مباشر دلوقتي</string>
+    <string name="home_starting_soon_badge">تبدأ قريب</string>
+
+    <string name="filter_title">الفلاتر</string>
+    <string name="filter_clear_all">امسح الكل</string>
+    <string name="filter_apply">عرض %1$d جلسة</string>
+    <string name="filter_apply_generic">طبّق الفلاتر</string>
+    <string name="filter_activity_label">النشاط</string>
+    <string name="filter_activity_all">كل الأنشطة</string>
+    <string name="filter_activity_running">جري</string>
+    <string name="filter_activity_cycling">ركوب دراجات</string>
+    <string name="filter_when_label">امتى؟</string>
+    <string name="filter_when_any">أي وقت</string>
+    <string name="filter_when_today">النهارده</string>
+    <string name="filter_when_tomorrow">بكرة</string>
+    <string name="filter_when_this_week">الأسبوع ده</string>
+    <string name="filter_when_weekend">الويك إند</string>
+    <string name="filter_distance_label">المسافة منك</string>
+    <string name="filter_distance_any">أي مسافة</string>
+    <string name="filter_distance_5km">لحد ٥ كم</string>
+    <string name="filter_distance_10km">لحد ١٠ كم</string>
+    <string name="filter_distance_25km">لحد ٢٥ كم</string>
+    <string name="filter_level_label">المستوى</string>
+    <string name="filter_level_all">كل المستويات</string>
+    <string name="filter_level_beginner">مناسب للمبتدئين</string>
+    <string name="filter_only_available_seats">أماكن متاحة بس</string>
+    <string name="filter_beginner_friendly">مناسب للمبتدئين</string>
+    <string name="filter_near_me">قريبة مني</string>
+
+    <!-- Session details -->
+    <string name="details_kicker_upcoming">الجلسة الجاية</string>
+    <string name="details_kicker_live">مباشر دلوقتي</string>
+    <string name="details_kicker_ended">انتهت الجلسة</string>
+    <string name="details_kicker_cancelled">الجلسة اتلغت</string>
+    <string name="details_kicker_full">اكتمل العدد</string>
+    <string name="details_book_cta">احجز مكانك</string>
+    <string name="details_edit_booking_cta">عدّل الحجز</string>
+    <string name="details_join_waitlist_cta">انضم لقائمة الانتظار</string>
+    <string name="details_leave_waitlist_cta">اخرج من قائمة الانتظار</string>
+    <string name="details_cancel_booking_cta">إلغاء الحجز</string>
+    <string name="details_already_booked">إنت حاجز مكانك بالفعل</string>
+    <string name="details_on_waitlist">إنت في قائمة الانتظار</string>
+    <string name="details_booking_closed">الحجز اتقفل للجلسة دي</string>
+    <string name="details_session_cancelled">الجلسة دي اتلغت</string>
+    <string name="details_session_full">الجلسة اكتملت</string>
+    <string name="details_hosted_by">من تنظيم %1$s</string>
+    <string name="details_organizer_label">المنظم</string>
+    <string name="details_about_title">عن الجلسة</string>
+    <string name="details_meeting_point_label">نقطة التجمع</string>
+    <string name="details_route_label">المسار</string>
+    <string name="details_distance_label">المسافة</string>
+    <string name="details_pace_label">الإيقاع</string>
+    <string name="details_duration_label">المدة</string>
+    <string name="details_start_time_label">وقت البداية</string>
+    <string name="details_end_time_label">وقت النهاية المتوقع</string>
+    <string name="details_level_label">المستوى</string>
+    <string name="details_notes_title">ملاحظات المنظم</string>
+    <string name="details_bring_title">هات معاك إيه</string>
+    <string name="details_participants_title">المشاركين</string>
+    <string name="details_show_participants">شوف المشاركين</string>
+    <string name="details_map_label">المسار على الخريطة</string>
+    <string name="details_directions">الاتجاهات</string>
+    <string name="details_share">مشاركة</string>
+    <string name="details_report">إبلاغ</string>
+    <string name="details_seats_progress_label">المقاعد المحجوزة</string>
+    <string name="details_seats_of">%1$d من %2$d</string>
+
+    <!-- Booking confirmation -->
+    <string name="booking_title">تأكيد الحجز</string>
+    <string name="booking_success_title">تم حجز مكانك</string>
+    <string name="booking_success_body">مكانك محجوز في جلسة %1$s يوم %2$s الساعة %3$s.</string>
+    <string name="booking_seat_confirmed">تم تأكيد المقعد</string>
+    <string name="booking_add_to_calendar">أضف للتقويم</string>
+    <string name="booking_view_session">شوف الجلسة</string>
+    <string name="booking_back_home">رجوع للرئيسية</string>
+    <string name="booking_waitlist_title">إنت في قائمة الانتظار</string>
+    <string name="booking_waitlist_body">هنبلّغك لو مكان فضي في جلسة %1$s.</string>
+    <string name="booking_arrive_early">تعال قبل البداية بـ١٠ دقايق.</string>
+
+    <!-- My sessions -->
+    <string name="my_sessions_title">جلساتي</string>
+    <string name="my_sessions_tab_upcoming">القادمة</string>
+    <string name="my_sessions_tab_past">السابقة</string>
+    <string name="my_sessions_tab_hosted">اللي بنظمها</string>
+    <string name="my_sessions_empty_upcoming_title">لسه مفيش جلسات قادمة</string>
+    <string name="my_sessions_empty_upcoming_body">احجز جلسة من الرئيسية وهتظهر هنا.</string>
+    <string name="my_sessions_empty_past_title">لسه مفيش جلسات سابقة</string>
+    <string name="my_sessions_empty_past_body">الجلسات اللي هتحضرها وهتخلص هتظهر هنا.</string>
+    <string name="my_sessions_empty_hosted_title">لسه منظمتش جلسات</string>
+    <string name="my_sessions_empty_hosted_body">انشر أول جلسة ليك وخلي الناس تنضم.</string>
+    <string name="my_sessions_empty_cta_browse">تصفح الجلسات</string>
+    <string name="my_sessions_empty_cta_host">استضف جلسة</string>
+    <string name="my_sessions_state_host">إنت المنظم</string>
+    <string name="my_sessions_state_live">مباشر</string>
+    <string name="my_sessions_state_checkin">التجمع دلوقتي</string>
+    <string name="my_sessions_state_rest">استراحة</string>
+    <string name="my_sessions_state_sos">طوارئ</string>
+    <string name="my_sessions_state_ended">انتهت</string>
+    <string name="my_sessions_state_cancelled">اتلغت</string>
+
+    <!-- Session day and live states -->
+    <string name="session_day_greeting">أهلاً، %1$s</string>
+    <string name="state_upcoming_kicker">لسه بدري</string>
+    <string name="state_upcoming_title">الجلسة لسه جاية</string>
+    <string name="state_upcoming_body">جهّز نفسك وتعال في معادك.</string>
+    <string name="state_soon_kicker">قربت تبدأ</string>
+    <string name="state_soon_title">الجلسة قربت</string>
+    <string name="state_soon_body">اتجه لنقطة التجمع وخلّيك جاهز.</string>
+    <string name="state_checkin_kicker">وقت التجمع</string>
+    <string name="state_checkin_title">إحنا بنتجمع دلوقتي</string>
+    <string name="state_checkin_body">علّم حضورك وخلي المنظم يعرف إنك وصلت.</string>
+    <string name="state_live_kicker">مباشر</string>
+    <string name="state_live_title">الجلسة شغالة</string>
+    <string name="state_live_body">استمتع بالحركة وخليك مع المجموعة.</string>
+    <string name="state_rest_kicker">استراحة</string>
+    <string name="state_rest_title">خدنا استراحة قصيرة</string>
+    <string name="state_rest_body">الساعة واقفة. ارتاح وارجع وقت ما نكمّل.</string>
+    <string name="state_sos_kicker">طوارئ</string>
+    <string name="state_sos_title">محتاج مساعدة؟</string>
+    <string name="state_sos_body">بلّغ المنظم واتصل بخدمات الطوارئ لو محتاج.</string>
+    <string name="state_ended_kicker">خلصنا</string>
+    <string name="state_ended_title">الجلسة انتهت</string>
+    <string name="state_ended_body">شكراً لحضورك. شوف الملخص بتاعك.</string>
+    <string name="state_cancelled_kicker">اتلغت الجلسة</string>
+    <string name="state_cancelled_title">الجلسة دي اتلغت</string>
+    <string name="state_cancelled_body">دور على جلسة تانية قريبة منك.</string>
+
+    <string name="session_action_im_here">أنا وصلت</string>
+    <string name="session_action_running_late">هتأخر شوية</string>
+    <string name="session_action_cancel_booking">إلغاء الحجز</string>
+    <string name="session_action_start_live">ابدأ الجلسة</string>
+    <string name="session_action_end_session">إنهاء الجلسة</string>
+    <string name="session_action_pause_rest">خد استراحة</string>
+    <string name="session_action_resume">كمّل الجلسة</string>
+    <string name="session_action_report_sos">بلّغ عن طوارئ</string>
+    <string name="session_action_hold_sos">اضغط مطولاً للطوارئ</string>
+    <string name="session_action_im_safe">أنا في أمان</string>
+    <string name="session_action_resolved">اتحلت</string>
+    <string name="session_action_call_host">اتصل بالمنظم</string>
+    <string name="session_action_message_host">كلم المنظم</string>
+    <string name="session_action_open_map">افتح الخريطة</string>
+    <string name="session_action_view_summary">شوف الملخص</string>
+    <string name="session_action_leave_early">امشِ بدري</string>
+    <string name="session_action_i_am_host">إنت منظم الجلسة دي</string>
+
+    <string name="countdown_starts_in">هتبدأ بعد %1$s</string>
+    <string name="countdown_elapsed">مرّ %1$s</string>
+    <string name="countdown_h_mm">%1$d س %2$d د</string>
+    <string name="countdown_m_ss">%1$d:%2$02d</string>
+    <string name="countdown_h_mm_ss">%1$d:%2$02d:%3$02d</string>
+
+    <string name="live_elapsed_label">الوقت</string>
+    <string name="live_distance_label">المسافة</string>
+    <string name="live_pace_label">الإيقاع</string>
+    <string name="live_stops_label">توقفات</string>
+    <string name="live_banner_rest_body">استراحة قصيرة — بنكمّل قريب</string>
+    <string name="live_banner_sos_body">عندي حالة طوارئ — محتاج مساعدة</string>
+    <string name="live_go_button_label">يلا</string>
+
+    <string name="people_title">المجموعة</string>
+    <string name="people_empty_title">لسه مفيش حد وصل</string>
+    <string name="people_empty_body">المشاركين هيظهروا هنا أول ما يوصلوا.</string>
+    <string name="roster_status_arrived">وصل</string>
+    <string name="roster_status_on_the_way">في السكة</string>
+    <string name="roster_status_not_yet">لسه موصلش</string>
+    <string name="roster_status_you">إنت</string>
+    <string name="roster_status_host">المنظم</string>
+
+    <!-- Rest and SOS sheets -->
+    <string name="rest_sheet_title">ناخد استراحة؟</string>
+    <string name="rest_sheet_body">الساعة هتوقف ونبلّغ المجموعة إننا بنرتاح.</string>
+    <string name="rest_sheet_cta">ابدأ الاستراحة</string>
+    <string name="rest_resume_now">كمّل دلوقتي</string>
+    <string name="sos_sheet_title">بلّغ عن طوارئ</string>
+    <string name="sos_sheet_body">هنبلّغ المنظم فوراً ونشارك موقعك مع المجموعة.</string>
+    <string name="sos_call_emergency">اتصل بالطوارئ</string>
+    <string name="sos_notify_host">بلّغ المنظم</string>
+    <string name="sos_im_safe">أنا في أمان</string>
+    <string name="sos_hold_hint">اضغط مطولاً على الزر لمدة ثانية تقريباً.</string>
+    <string name="sos_resolved_title">تمام، اتحلت</string>
+    <string name="sos_resolved_body">شكراً. هنبلّغ المجموعة إنك تمام.</string>
+
+    <!-- Summary -->
+    <string name="summary_complete_kicker">أنجزتها!</string>
+    <string name="summary_complete_title">جلسة رائعة</string>
+    <string name="summary_complete_lede">خلّصت جلسة %1$s. شغل جامد!</string>
+    <string name="summary_partial_kicker">قريب</string>
+    <string name="summary_partial_title">محاولة كويسة</string>
+    <string name="summary_partial_lede">مشيت بدري من جلسة %1$s، بس لسه عملت اللي تقدر عليه.</string>
+    <string name="summary_past_kicker">من زمان</string>
+    <string name="summary_past_title">ملخص الجلسة</string>
+    <string name="summary_past_lede">ده ملخص جلستك في %1$s.</string>
+    <string name="summary_host_kicker">انتهت الجلسة</string>
+    <string name="summary_host_title">شكراً لاستضافتك</string>
+    <string name="summary_host_lede">الجلسة خلصت. شوف إزاي المجموعة عملت.</string>
+    <string name="summary_stats_distance_label">المسافة</string>
+    <string name="summary_stats_duration_label">المدة</string>
+    <string name="summary_stats_pace_label">متوسط الإيقاع</string>
+    <string name="summary_streak_title">استمراريتك بتزيد</string>
+    <string name="summary_rate_title">قيّم الجلسة</string>
+    <string name="summary_rate_great_route">مسار حلو</string>
+    <string name="summary_rate_friendly_host">منظم ودود</string>
+    <string name="summary_rate_good_pace">إيقاع مناسب</string>
+    <string name="summary_rate_clear_directions">تعليمات واضحة</string>
+    <string name="summary_rate_well_organized">تنظيم ممتاز</string>
+    <string name="summary_leave_feedback">سيب رأيك</string>
+    <string name="summary_feedback_hint">إيه اللي عجبك أو تحب يتغير؟</string>
+    <string name="summary_feedback_placeholder">اكتب رأيك هنا…</string>
+    <string name="summary_submit_feedback">إرسال</string>
+    <string name="summary_back_home">رجوع للرئيسية</string>
+    <string name="summary_view_next_session">الجلسة الجاية</string>
+    <string name="summary_mark_complete_label">علامة إنجاز</string>
+
+    <!-- Host / organize -->
+    <string name="host_title">استضف جلسة</string>
+    <string name="host_empty_title">لسه مفيش جلسات من تنظيمك</string>
+    <string name="host_empty_body">انشر أول جلسة وخلي المجموعة تنضم ليك.</string>
+    <string name="host_empty_cta">انشر جلسة</string>
+    <string name="host_panel_badge">لوحة المنظم</string>
+    <string name="organize_title">انشر جلسة</string>
+    <string name="organize_lede">املا التفاصيل وخلّي الناس تلاقي جلستك وتحجز فيها.</string>
+    <string name="organize_session_title_label">عنوان الجلسة</string>
+    <string name="organize_session_title_placeholder">مثال: جري صباحي على الكورنيش</string>
+    <string name="organize_activity_type_label">نوع النشاط</string>
+    <string name="organize_date_label">التاريخ</string>
+    <string name="organize_start_time_label">وقت البداية</string>
+    <string name="organize_end_time_label">وقت النهاية</string>
+    <string name="organize_meeting_point_label">نقطة التجمع</string>
+    <string name="organize_meeting_point_placeholder">اختار نقطة التجمع من الخريطة</string>
+    <string name="organize_route_label">المسار</string>
+    <string name="organize_route_unset_hint">لسه محددتش مسار. اختار واحد من الخريطة أو القايمة.</string>
+    <string name="organize_route_set_label">المسار جاهز</string>
+    <string name="organize_route_select_cta">اختار المسار</string>
+    <string name="organize_route_change_cta">غيّر المسار</string>
+    <string name="organize_route_build_cta">ارسم مسار</string>
+    <string name="organize_seats_label">عدد المقاعد</string>
+    <string name="organize_seats_hint">كام شخص يقدر ينضم؟</string>
+    <string name="organize_pace_label">الإيقاع المتوقع</string>
+    <string name="organize_level_label">المستوى</string>
+    <string name="organize_description_label">وصف الجلسة</string>
+    <string name="organize_description_placeholder">احكيلنا عن الجلسة…</string>
+    <string name="organize_bring_label">الناس تجيب إيه؟</string>
+    <string name="organize_bring_placeholder">مياه، خوذة، إضاءة…</string>
+    <string name="organize_notes_label">ملاحظات للمشاركين</string>
+    <string name="organize_publish_cta">انشر الجلسة</string>
+    <string name="publish_success_title">اتنشرت جلستك</string>
+    <string name="publish_success_body">جلستك %1$s بقت متاحة للناس تحجز فيها.</string>
+    <string name="publish_view_session_cta">شوف الجلسة</string>
+    <string name="publish_create_another_cta">انشر جلسة تانية</string>
+
+    <!-- Map picker and route picker -->
+    <string name="map_picker_title">اختار نقطة على الخريطة</string>
+    <string name="map_picker_search_hint">ابحث عن شارع أو مكان</string>
+    <string name="map_picker_use_current_location">استخدم موقعي الحالي</string>
+    <string name="map_picker_confirm_cta">تأكيد النقطة</string>
+    <string name="map_picker_cancel_cta">إلغاء</string>
+    <string name="map_picker_note_hint">أضف ملاحظة عن المكان (اختياري)</string>
+    <string name="route_picker_title">اختار المسار</string>
+    <string name="route_picker_from_map">من الخريطة</string>
+    <string name="route_picker_from_list">من القايمة</string>
+    <string name="route_picker_close_cta">تمام، اخترت</string>
+    <string name="route_meta_distance_pace">%1$s • إيقاع %2$s</string>
+
+    <!-- Profile and settings -->
+    <string name="profile_title">حسابي</string>
+    <string name="profile_edit_cta">تعديل الملف</string>
+    <string name="profile_save_cta">حفظ التغييرات</string>
+    <string name="profile_member_since">عضو من %1$s</string>
+    <string name="profile_sessions_done_label">جلسات خلّصتها</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_section_account">الحساب</string>
+    <string name="settings_section_preferences">التفضيلات</string>
+    <string name="settings_section_support">الدعم</string>
+    <string name="settings_section_legal">قانوني</string>
+    <string name="settings_theme_label">المظهر</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">غامق</string>
+    <string name="settings_theme_auto">حسب النظام</string>
+    <string name="settings_language_label">اللغة</string>
+    <string name="settings_language_ar">العربية</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_notifications_label">الإشعارات</string>
+    <string name="settings_notifications_help">تنبيهات الحجز والجلسات المباشرة والتذكيرات</string>
+    <string name="settings_live_location_label">مشاركة الموقع المباشر</string>
+    <string name="settings_live_location_help">شارك موقعك مع المجموعة أثناء الجلسة بس</string>
+    <string name="settings_emergency_contact_label">جهة الطوارئ</string>
+    <string name="settings_privacy_label">الخصوصية</string>
+    <string name="settings_terms_label">الشروط والأحكام</string>
+    <string name="settings_help_label">المساعدة والدعم</string>
+    <string name="settings_about_label">عن درب</string>
+    <string name="settings_version_label">الإصدار %1$s</string>
+    <string name="settings_logout_label">تسجيل الخروج</string>
+
+    <!-- Safety card -->
+    <string name="safety_card_title">سلامتك أهم حاجة</string>
+    <string name="safety_card_body">شارك خطتك مع جهة الطوارئ، وخلي الموقع المباشر شغال أثناء الجلسة.</string>
+    <string name="safety_share_location_cta">شغّل الموقع المباشر</string>
+    <string name="safety_emergency_contact_cta">عدّل جهة الطوارئ</string>
+    <string name="safety_sos_explainer">استخدم زر الطوارئ مع أي إصابة أو موقف مش آمن.</string>
+
+    <!-- Toasts and short feedback -->
+    <string name="toast_booked">تم حجز مكانك</string>
+    <string name="toast_booking_cancelled">اتلغى الحجز</string>
+    <string name="toast_waitlist_joined">انضمّيت لقائمة الانتظار</string>
+    <string name="toast_waitlist_left">خرجت من قائمة الانتظار</string>
+    <string name="toast_filter_applied">اتطبّقت الفلاتر — %1$d جلسة</string>
+    <string name="toast_route_saved">اتحفظ المسار</string>
+    <string name="toast_meeting_point_saved">اتحفظت نقطة التجمع</string>
+    <string name="toast_report_sent">اتبعث البلاغ. شكراً.</string>
+    <string name="toast_profile_saved">اتحفظ ملفك</string>
+    <string name="toast_settings_saved">اتحفظت الإعدادات</string>
+    <string name="toast_link_copied">اتنسخ الرابط</string>
+    <string name="toast_feedback_sent">اتبعث رأيك</string>
+    <string name="toast_left_early_recorded">اتسجل خروجك بدري</string>
+    <string name="toast_live_started">بدأت الجلسة</string>
+    <string name="toast_rest_started">بدأت الاستراحة</string>
+    <string name="toast_session_resumed">رجعنا نكمّل</string>
+    <string name="toast_sos_sent">اتبعث تنبيه الطوارئ للمنظم</string>
+    <string name="toast_logged_out">سجلت خروجك</string>
+    <string name="toast_guest_continue">بتتصفح كضيف</string>
+
+    <!-- Plurals -->
+    <plurals name="sessions_count">
+        <item quantity="zero">مفيش جلسات</item>
+        <item quantity="one">جلسة واحدة</item>
+        <item quantity="two">جلستان</item>
+        <item quantity="few">%1$d جلسات</item>
+        <item quantity="many">%1$d جلسة</item>
+        <item quantity="other">%1$d جلسة</item>
+    </plurals>
+    <plurals name="seats_left">
+        <item quantity="zero">مفيش أماكن</item>
+        <item quantity="one">متبقي مكان واحد</item>
+        <item quantity="two">متبقي مكانان</item>
+        <item quantity="few">متبقي %1$d أماكن</item>
+        <item quantity="many">متبقي %1$d مكان</item>
+        <item quantity="other">متبقي %1$d مكان</item>
+    </plurals>
+    <plurals name="participants_joined">
+        <item quantity="zero">لسه مفيش مشاركين</item>
+        <item quantity="one">انضم شخص واحد</item>
+        <item quantity="two">انضم شخصان</item>
+        <item quantity="few">انضم %1$d أشخاص</item>
+        <item quantity="many">انضم %1$d شخص</item>
+        <item quantity="other">انضم %1$d شخص</item>
+    </plurals>
+    <plurals name="minutes_late">
+        <item quantity="zero">مش متأخر</item>
+        <item quantity="one">متأخر دقيقة واحدة</item>
+        <item quantity="two">متأخر دقيقتان</item>
+        <item quantity="few">متأخر %1$d دقايق</item>
+        <item quantity="many">متأخر %1$d دقيقة</item>
+        <item quantity="other">متأخر %1$d دقيقة</item>
+    </plurals>
+    <plurals name="streak_weeks">
+        <item quantity="zero">لسه مفيش أسابيع متواصلة</item>
+        <item quantity="one">أسبوع متواصل واحد</item>
+        <item quantity="two">أسبوعان متواصلان</item>
+        <item quantity="few">%1$d أسابيع متواصلة</item>
+        <item quantity="many">%1$d أسبوع متواصل</item>
+        <item quantity="other">%1$d أسبوع متواصل</item>
+    </plurals>
+    <plurals name="results_count">
+        <item quantity="zero">مفيش نتائج</item>
+        <item quantity="one">نتيجة واحدة</item>
+        <item quantity="two">نتيجتان</item>
+        <item quantity="few">%1$d نتائج</item>
+        <item quantity="many">%1$d نتيجة</item>
+        <item quantity="other">%1$d نتيجة</item>
+    </plurals>
+    <plurals name="error_summary_count">
+        <item quantity="zero">مفيش أخطاء</item>
+        <item quantity="one">يوجد خطأ واحد لازم تراجعه</item>
+        <item quantity="two">يوجد خطآن لازم تراجعهما</item>
+        <item quantity="few">يوجد %1$d أخطاء لازم تراجعها</item>
+        <item quantity="many">يوجد %1$d خطأ لازم تراجعه</item>
+        <item quantity="other">يوجد %1$d خطأ لازم تراجعه</item>
+    </plurals>
 </resources>
