@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fallback hero illustration (sunset ride) in the Darb palette.
+     Drop a photo at res/drawable-nodpi/onboarding_hero_cycle.jpg to replace it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="250dp"
+    android:viewportWidth="400"
+    android:viewportHeight="250">
+    <path
+        android:fillColor="#FFE3D3"
+        android:pathData="M0,0h400v250H0Z" />
+    <path
+        android:fillColor="#FF4A2D"
+        android:pathData="M306,72m-44,0a44,44 0,1 0,88 0a44,44 0,1 0,-88 0"
+        android:strokeWidth="3"
+        android:strokeColor="#171310" />
+    <path
+        android:fillAlpha="0.7"
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,58h76a12,12 0,1 1,-12,-12H56a12,12 0,1 0,-12,12Z M196,36h52a10,10 0,1 1,-10,-10h-32a10,10 0,1 0,-10,10Z" />
+    <!-- lake + promenade -->
+    <path
+        android:fillColor="#BFE0E8"
+        android:pathData="M0,150 Q120,134 230,147 T400,139 V188 H0Z" />
+    <path
+        android:fillColor="#171310"
+        android:pathData="M0,188h400v62H0Z" />
+    <path
+        android:fillColor="#FAF3E3"
+        android:pathData="M24,222h38v5H24Z M172,222h38v5h-38Z M318,222h38v5h-38Z" />
+    <!-- trailing rider -->
+    <group
+        android:scaleX="3"
+        android:scaleY="3"
+        android:translateX="52"
+        android:translateY="122">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M6,18m-3.6,0a3.6,3.6 0,1 0,7.2 0a3.6,3.6 0,1 0,-7.2 0M18.5,18m-3.6,0a3.6,3.6 0,1 0,7.2 0a3.6,3.6 0,1 0,-7.2 0"
+            android:strokeWidth="1.5"
+            android:strokeColor="#5F5747" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M6,18L11,10.5h5.5L18.5,18M11,10.5l1.8,7M16.5,10.5L14.8,18M10,10.5h2.2M16.2,10.5l1,-1.4M13.8,18h1.6"
+            android:strokeWidth="1.5"
+            android:strokeColor="#5F5747"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:fillColor="#5F5747"
+            android:pathData="M13.6,3.8m-1.8,0a1.8,1.8 0,1 0,3.6 0a1.8,1.8 0,1 0,-3.6 0" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M12.8,6.2L15,10.3M13.2,7.2l3.6,2.6M15,10.3l-2.4,3.6 2.4,3.4M14.6,10.6l-1.8,4 2.8,2.4"
+            android:strokeWidth="1.6"
+            android:strokeColor="#5F5747"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+    <!-- lead rider -->
+    <group
+        android:scaleX="4"
+        android:scaleY="4"
+        android:translateX="212"
+        android:translateY="98">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M6,18m-3.6,0a3.6,3.6 0,1 0,7.2 0a3.6,3.6 0,1 0,-7.2 0M18.5,18m-3.6,0a3.6,3.6 0,1 0,7.2 0a3.6,3.6 0,1 0,-7.2 0"
+            android:strokeWidth="1.5"
+            android:strokeColor="#171310" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M6,18L11,10.5h5.5L18.5,18M11,10.5l1.8,7M16.5,10.5L14.8,18M10,10.5h2.2M16.2,10.5l1,-1.4M13.8,18h1.6"
+            android:strokeWidth="1.5"
+            android:strokeColor="#171310"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:fillColor="#171310"
+            android:pathData="M13.6,3.8m-1.8,0a1.8,1.8 0,1 0,3.6 0a1.8,1.8 0,1 0,-3.6 0" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M12.8,6.2L15,10.3M13.2,7.2l3.6,2.6M15,10.3l-2.4,3.6 2.4,3.4M14.6,10.6l-1.8,4 2.8,2.4"
+            android:strokeWidth="1.6"
+            android:strokeColor="#171310"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding page dots: 36dp targets, active dot stretches to a pill.
+     Included by activity_onboarding.xml; constraints live on the <include>. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/pageDots"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="horizontal">
+
+    <FrameLayout
+        android:id="@+id/dotTouch1"
+        android:layout_width="@dimen/darb_onboarding_dot_touch"
+        android:layout_height="@dimen/darb_onboarding_dot_touch"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/onboarding_screen_of"
+        android:focusable="true"
+        tools:ignore="ContentDescription">
+
+        <View
+            android:id="@+id/dot1"
+            android:layout_width="@dimen/darb_onboarding_dot_active_width"
+            android:layout_height="@dimen/darb_onboarding_dot_size"
+            android:layout_gravity="center"
+            tools:background="@drawable/bg_dot_active" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/dotTouch2"
+        android:layout_width="@dimen/darb_onboarding_dot_touch"
+        android:layout_height="@dimen/darb_onboarding_dot_touch"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/onboarding_screen_of"
+        android:focusable="true"
+        tools:ignore="ContentDescription">
+
+        <View
+            android:id="@+id/dot2"
+            android:layout_width="@dimen/darb_onboarding_dot_size"
+            android:layout_height="@dimen/darb_onboarding_dot_size"
+            android:layout_gravity="center"
+            tools:background="@drawable/bg_dot_inactive" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/dotTouch3"
+        android:layout_width="@dimen/darb_onboarding_dot_touch"
+        android:layout_height="@dimen/darb_onboarding_dot_touch"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/onboarding_screen_of"
+        android:focusable="true"
+        tools:ignore="ContentDescription">
+
+        <View
+            android:id="@+id/dot3"
+            android:layout_width="@dimen/darb_onboarding_dot_size"
+            android:layout_height="@dimen/darb_onboarding_dot_size"
+            android:layout_gravity="center"
+            tools:background="@drawable/bg_dot_inactive" />
+    </FrameLayout>
+</LinearLayout>

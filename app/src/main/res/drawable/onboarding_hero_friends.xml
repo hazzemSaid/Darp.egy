@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fallback hero illustration (friends) in the Darb palette.
+     Drop a photo at res/drawable-nodpi/onboarding_hero_friends.jpg to replace it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="250dp"
+    android:viewportWidth="400"
+    android:viewportHeight="250">
+    <path
+        android:fillColor="#F6E7C8"
+        android:pathData="M0,0h400v250H0Z" />
+    <path
+        android:fillColor="#EDF8D2"
+        android:pathData="M320,160m-115,0a115,115 0,1 0,230 0a115,115 0,1 0,-230 0" />
+    <path
+        android:fillColor="#C8F04A"
+        android:pathData="M332,56m-36,0a36,36 0,1 0,72 0a36,36 0,1 0,-72 0"
+        android:strokeWidth="3"
+        android:strokeColor="#171310" />
+    <path
+        android:fillColor="#E3D5B4"
+        android:pathData="M0,192 Q120,166 240,186 T400,176 V250 H0Z" />
+    <!-- the animated route overlay (OnboardingRouteView) draws the path over this scene -->
+    <!-- three friends -->
+    <group
+        android:scaleX="4.2"
+        android:scaleY="4.2"
+        android:translateX="62"
+        android:translateY="98">
+        <path
+            android:fillColor="#171310"
+            android:pathData="M15,4.5m-1.9,0a1.9,1.9 0,1 0,3.8 0a1.9,1.9 0,1 0,-3.8 0" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M13.5,9.2L10,12.4l2.6,2.4-2,4.7M13.5,9.2l3.3,1.8 1.2,3M10,12.4L6.8,11"
+            android:strokeWidth="1.9"
+            android:strokeColor="#171310"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+    <group
+        android:scaleX="4.2"
+        android:scaleY="4.2"
+        android:translateX="158"
+        android:translateY="82">
+        <path
+            android:fillColor="#0E7A5F"
+            android:pathData="M15,4.5m-1.9,0a1.9,1.9 0,1 0,3.8 0a1.9,1.9 0,1 0,-3.8 0" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M13.5,9.2L10,12.4l2.6,2.4-2,4.7M13.5,9.2l3.3,1.8 1.2,3M10,12.4L6.8,11"
+            android:strokeWidth="1.9"
+            android:strokeColor="#0E7A5F"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+    <group
+        android:scaleX="4.2"
+        android:scaleY="4.2"
+        android:translateX="248"
+        android:translateY="100">
+        <path
+            android:fillColor="#FF4A2D"
+            android:pathData="M15,4.5m-1.9,0a1.9,1.9 0,1 0,3.8 0a1.9,1.9 0,1 0,-3.8 0" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M13.5,9.2L10,12.4l2.6,2.4-2,4.7M13.5,9.2l3.3,1.8 1.2,3M10,12.4L6.8,11"
+            android:strokeWidth="1.9"
+            android:strokeColor="#FF4A2D"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>
