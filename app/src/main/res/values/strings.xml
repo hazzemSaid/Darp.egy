@@ -73,6 +73,11 @@
     <string name="nav_host">استضف</string>
     <string name="nav_account">حسابي</string>
 
+    <!-- Navigation graph placeholders (temporary bodies until each tab is built) -->
+    <string name="home_placeholder_body">هنا هتتبني شاشة الرئيسية في الخطوة الجاية.</string>
+    <string name="home_placeholder_details_button">شاشة التفاصيل (تجريبي)</string>
+    <string name="details_placeholder_session_id">معرّف السيشن: %1$s</string>
+
     <!-- Onboarding (copy from the enhanced prototype's 3-screen welcome flow) -->
     <string name="onboarding_skip">تخطّي</string>
     <string name="onboarding_next">التالي</string>

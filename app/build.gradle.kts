@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.android.application)
+    alias(libs.plugins.androidx.navigation.safeargs)
     id("com.google.gms.google-services")
 
     id("io.sentry.android.gradle") version "6.29.0"
@@ -60,6 +61,9 @@ dependencies {
     implementation(libs.androidx.constraintlayout)
     implementation(libs.androidx.core.ktx)
     implementation(libs.material)
+    // Navigation Component: single-activity nav graph (see res/navigation/main_nav_graph.xml).
+    implementation(libs.androidx.navigation.fragment.ktx)
+    implementation(libs.androidx.navigation.ui.ktx)
     // MapLibre rendering for the MapTiler style used on the onboarding map hero.
     implementation("org.maplibre.gl:android-sdk:11.11.0")
     testImplementation(libs.junit)

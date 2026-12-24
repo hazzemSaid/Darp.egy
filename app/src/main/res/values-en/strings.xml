@@ -73,6 +73,11 @@
     <string name="nav_host">Host</string>
     <string name="nav_account">Account</string>
 
+    <!-- Navigation graph placeholders (temporary bodies until each tab is built) -->
+    <string name="home_placeholder_body">The Home screen will be built here in the next step.</string>
+    <string name="home_placeholder_details_button">Details screen (placeholder)</string>
+    <string name="details_placeholder_session_id">Session ID: %1$s</string>
+
     <!-- Onboarding (copy from the enhanced prototype's 3-screen welcome flow) -->
     <string name="onboarding_skip">Skip</string>
     <string name="onboarding_next">Next</string>
